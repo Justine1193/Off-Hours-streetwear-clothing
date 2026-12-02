@@ -93,7 +93,7 @@ off-hours/
   "slug": "night-shift-hoodie",
   "chapter": "A1",
   "name": "Night Shift Hoodie",
-  "price": 8800,                         // cents
+  "price": 499000,                       // centavos (PHP), shown as ₱4,990
   "currency": "usd",
   "colors": [{ "name": "Toner", "hex": "#151515", "images": ["…"] }],
   "sizes": ["XS","S","M","L","XL","XXL"],
