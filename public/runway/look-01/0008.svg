@@ -14,18 +14,18 @@
   <g transform="translate(800 611.0056803413937) scale(0.4625984251968504)" stroke="#111" stroke-width="3" stroke-linejoin="round">
     <ellipse cx="0" cy="6" rx="150" ry="22" fill="rgba(0,0,0,.28)" stroke="none"/>
     <!-- legs / cargos -->
-    <path d="M-104 -300 L-6 -300 L-14 -35.4805029709527 L-96 -35.4805029709527 Z" fill="#6F6E69"/>
-    <path d="M6 -300 L104 -300 L96 -24 L14 -24 Z" fill="#6F6E69"/>
-    <rect x="-100" y="-175.74025148547634" width="34" height="46" fill="#6F6E69" stroke-width="2.5"/>
-    <rect x="66" y="-170" width="34" height="46" fill="#6F6E69" stroke-width="2.5"/>
+    <path d="M-104 -300 L-6 -300 L-14 -35.4805029709527 L-96 -35.4805029709527 Z" fill="#FF5A1F"/>
+    <path d="M6 -300 L104 -300 L96 -24 L14 -24 Z" fill="#FF5A1F"/>
+    <rect x="-100" y="-175.74025148547634" width="34" height="46" fill="#FF5A1F" stroke-width="2.5"/>
+    <rect x="66" y="-170" width="34" height="46" fill="#FF5A1F" stroke-width="2.5"/>
     <rect x="-104" y="-39.4805029709527" width="96" height="30" rx="10" fill="#1b1b1b"/>
     <rect x="8" y="-28" width="96" height="30" rx="10" fill="#1b1b1b"/>
     <!-- sleeves -->
-    <g transform="rotate(3.444150891285809 -118 -530)"><path d="M-118 -540 L-160 -330 L-112 -322 L-86 -500 Z" fill="#161616"/></g>
-    <g transform="rotate(-3.444150891285809 118 -530)"><path d="M118 -540 L160 -330 L112 -322 L86 -500 Z" fill="#161616"/></g>
-    <ellipse cx="0" cy="-590" rx="74" ry="62" fill="#161616"/>
+    <g transform="rotate(3.444150891285809 -118 -530)"><path d="M-118 -540 L-160 -330 L-112 -322 L-86 -500 Z" fill="#FF5A1F"/></g>
+    <g transform="rotate(-3.444150891285809 118 -530)"><path d="M118 -540 L160 -330 L112 -322 L86 -500 Z" fill="#FF5A1F"/></g>
+    <ellipse cx="0" cy="-590" rx="74" ry="62" fill="#FF5A1F"/>
     <!-- torso -->
-    <path d="M-118 -548 Q0 -566 118 -548 L108 -270 Q0 -258 -108 -270 Z" fill="#161616"/>
+    <path d="M-118 -548 Q0 -566 118 -548 L108 -270 Q0 -258 -108 -270 Z" fill="#FF5A1F"/>
     <path d="M-58 -380 L58 -380 L66 -318 L-66 -318 Z" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="3"/>
     <!-- head + cap -->
     <rect x="-16" y="-574" width="32" height="24" fill="#7d7c77" stroke="none"/>

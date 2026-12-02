@@ -13,14 +13,14 @@ Download the video as `incoming/look-0N.mp4` (Flow's extra code in the name is f
 
 **Attach, in order** (JPG copies in `incoming/runway-refs/look-01/`):
 
-| 1. Night Shift Hoodie · Toner | 2. Clock-Out Cargo · Concrete | 3. Closing Time Cap · Hi-Vis |
+| 1. Night Shift Hoodie · Hi-Vis | 2. Night Market Cargo · Hi-Vis | 3. Closing Time Cap · Hi-Vis |
 |---|---|---|
-| <img src="incoming/runway-refs/look-01/1-hoodie.jpg" width="180" alt="Night Shift Hoodie"><br>`1-hoodie.jpg` | <img src="incoming/runway-refs/look-01/2-cargo.jpg" width="180" alt="Clock-Out Cargo"><br>`2-cargo.jpg` | <img src="incoming/runway-refs/look-01/3-cap.jpg" width="180" alt="Closing Time Cap"><br>`3-cap.jpg` |
+| <img src="incoming/runway-refs/look-01/1-hoodie.jpg" width="180" alt="Night Shift Hoodie"><br>`1-hoodie.jpg` | <img src="incoming/runway-refs/look-01/2-cargo.jpg" width="180" alt="Night Market Cargo"><br>`2-cargo.jpg` | <img src="incoming/runway-refs/look-01/3-cap.jpg" width="180" alt="Closing Time Cap"><br>`3-cap.jpg` |
 
 **Step 1, start frame (image, 16:9):**
 
 ```
-Photoreal fashion lookbook still, 16:9. A faceless display mannequin with a smooth matte mid-grey head and hands (no face, no hair) stands far back in a seamless white photo studio: an endless curved white cyclorama wall and floor (#F4F3EF) with no visible corners or horizon, centered, facing the camera, full body visible and small, about one third of the frame height, with lots of empty space around it. The mannequin wears exactly the garments in the reference images: Image 1 is the exact hoodie, near-black (#161616); Image 2 is the exact cargo trousers, dark concrete grey (#6F6E69); Image 3 is the exact cap, bright hi-vis orange (#FF5A1F). Each garment is worn front-facing exactly as its reference shows it: the same colour, cut, print size and placement, and printed text. Do not add prints that are not visible in the references, and do not change any garment's colour. Plain dark sneakers. Camera locked at chest height, 35mm lens, soft even high-key studio light, a soft contact shadow under the feet, crisp and clean. No other people, no added text or logos.
+Photoreal fashion lookbook still, 16:9. A faceless display mannequin with a smooth matte mid-grey head and hands (no face, no hair) stands far back in a seamless white photo studio: an endless curved white cyclorama wall and floor (#F4F3EF) with no visible corners or horizon, centered, facing the camera, full body visible and small, about one third of the frame height, with lots of empty space around it. The mannequin wears exactly the garments in the reference images: Image 1 is the exact hoodie, bright hi-vis orange (#FF5A1F); Image 2 is the exact cargo trousers, bright hi-vis orange (#FF5A1F); Image 3 is the exact cap, bright hi-vis orange (#FF5A1F). Each garment is worn front-facing exactly as its reference shows it: the same colour, cut, print size and placement, and printed text. Do not add prints that are not visible in the references, and do not change any garment's colour. Plain dark sneakers. Camera locked at chest height, 35mm lens, soft even high-key studio light, a soft contact shadow under the feet, crisp and clean. No other people, no added text or logos.
 ```
 
 **Step 2, walk video (Veo, frames to video, 16:9, 8 s):**
@@ -35,14 +35,14 @@ Save as `incoming/look-01.mp4`.
 
 **Attach, in order** (JPG copies in `incoming/runway-refs/look-02/`):
 
-| 1. 3AM Crew · Hi-Vis | 2. Late Shift Cargo · Photocopy | 3. Off Duty Cap · Night Bus Blue |
+| 1. 3AM Crew · Photocopy | 2. Late Shift Cargo · Photocopy | 3. Off Duty Cap · Photocopy |
 |---|---|---|
 | <img src="incoming/runway-refs/look-02/1-crewneck.jpg" width="180" alt="3AM Crew"><br>`1-crewneck.jpg` | <img src="incoming/runway-refs/look-02/2-cargo.jpg" width="180" alt="Late Shift Cargo"><br>`2-cargo.jpg` | <img src="incoming/runway-refs/look-02/3-cap.jpg" width="180" alt="Off Duty Cap"><br>`3-cap.jpg` |
 
 **Step 1, start frame (image, 16:9):**
 
 ```
-Photoreal fashion lookbook still, 16:9. A faceless display mannequin with a smooth matte mid-grey head and hands (no face, no hair) stands far back in a seamless white photo studio: an endless curved white cyclorama wall and floor (#F4F3EF) with no visible corners or horizon, centered, facing the camera, full body visible and small, about one third of the frame height, with lots of empty space around it. The mannequin wears exactly the garments in the reference images: Image 1 is the exact crewneck sweatshirt, bright hi-vis orange (#FF5A1F); Image 2 is the exact cargo trousers, warm off-white (#E4E1D8); Image 3 is the exact cap, deep navy blue (#26324A). Each garment is worn front-facing exactly as its reference shows it: the same colour, cut, print size and placement, and printed text. Do not add prints that are not visible in the references, and do not change any garment's colour. Plain dark sneakers. Camera locked at chest height, 35mm lens, soft even high-key studio light, a soft contact shadow under the feet, crisp and clean. No other people, no added text or logos.
+Photoreal fashion lookbook still, 16:9. A faceless display mannequin with a smooth matte mid-grey head and hands (no face, no hair) stands far back in a seamless white photo studio: an endless curved white cyclorama wall and floor (#F4F3EF) with no visible corners or horizon, centered, facing the camera, full body visible and small, about one third of the frame height, with lots of empty space around it. The mannequin wears exactly the garments in the reference images: Image 1 is the exact crewneck sweatshirt, warm off-white (#E4E1D8); Image 2 is the exact cargo trousers, warm off-white (#E4E1D8); Image 3 is the exact cap, warm off-white (#E4E1D8). Each garment is worn front-facing exactly as its reference shows it: the same colour, cut, print size and placement, and printed text. Do not add prints that are not visible in the references, and do not change any garment's colour. Plain dark sneakers. Camera locked at chest height, 35mm lens, soft even high-key studio light, a soft contact shadow under the feet, crisp and clean. No other people, no added text or logos.
 ```
 
 **Step 2, walk video (Veo, frames to video, 16:9, 8 s):**
@@ -53,18 +53,18 @@ The faceless mannequin walks steadily straight toward the camera with a calm, na
 
 Save as `incoming/look-02.mp4`.
 
-## look-03 · Lights out
+## look-03 · Night bus
 
 **Attach, in order** (JPG copies in `incoming/runway-refs/look-03/`):
 
-| 1. Lights Out Zip Hoodie · Sticker Yellow | 2. Night Market Cargo · Toner | 3. Lights Out Five-Panel · Toner |
+| 1. Overtime Hoodie · Night Bus Blue | 2. Back Exit Cargo · Night Bus Blue | 3. Off Duty Cap · Night Bus Blue |
 |---|---|---|
-| <img src="incoming/runway-refs/look-03/1-hoodie.jpg" width="180" alt="Lights Out Zip Hoodie"><br>`1-hoodie.jpg` | <img src="incoming/runway-refs/look-03/2-cargo.jpg" width="180" alt="Night Market Cargo"><br>`2-cargo.jpg` | <img src="incoming/runway-refs/look-03/3-cap.jpg" width="180" alt="Lights Out Five-Panel"><br>`3-cap.jpg` |
+| <img src="incoming/runway-refs/look-03/1-hoodie.jpg" width="180" alt="Overtime Hoodie"><br>`1-hoodie.jpg` | <img src="incoming/runway-refs/look-03/2-cargo.jpg" width="180" alt="Back Exit Cargo"><br>`2-cargo.jpg` | <img src="incoming/runway-refs/look-03/3-cap.jpg" width="180" alt="Off Duty Cap"><br>`3-cap.jpg` |
 
 **Step 1, start frame (image, 16:9):**
 
 ```
-Photoreal fashion lookbook still, 16:9. A faceless display mannequin with a smooth matte mid-grey head and hands (no face, no hair) stands far back in a seamless white photo studio: an endless curved white cyclorama wall and floor (#F4F3EF) with no visible corners or horizon, centered, facing the camera, full body visible and small, about one third of the frame height, with lots of empty space around it. The mannequin wears exactly the garments in the reference images: Image 1 is the exact hoodie, bright sticker yellow (#F4E04D); Image 2 is the exact cargo trousers, near-black (#161616); Image 3 is the exact cap, near-black (#161616). Each garment is worn front-facing exactly as its reference shows it: the same colour, cut, print size and placement, and printed text. Do not add prints that are not visible in the references, and do not change any garment's colour. Plain dark sneakers. Camera locked at chest height, 35mm lens, soft even high-key studio light, a soft contact shadow under the feet, crisp and clean. No other people, no added text or logos.
+Photoreal fashion lookbook still, 16:9. A faceless display mannequin with a smooth matte mid-grey head and hands (no face, no hair) stands far back in a seamless white photo studio: an endless curved white cyclorama wall and floor (#F4F3EF) with no visible corners or horizon, centered, facing the camera, full body visible and small, about one third of the frame height, with lots of empty space around it. The mannequin wears exactly the garments in the reference images: Image 1 is the exact hoodie, deep navy blue (#26324A); Image 2 is the exact cargo trousers, deep navy blue (#26324A); Image 3 is the exact cap, deep navy blue (#26324A). Each garment is worn front-facing exactly as its reference shows it: the same colour, cut, print size and placement, and printed text. Do not add prints that are not visible in the references, and do not change any garment's colour. Plain dark sneakers. Camera locked at chest height, 35mm lens, soft even high-key studio light, a soft contact shadow under the feet, crisp and clean. No other people, no added text or logos.
 ```
 
 **Step 2, walk video (Veo, frames to video, 16:9, 8 s):**
@@ -75,18 +75,18 @@ The faceless mannequin walks steadily straight toward the camera with a calm, na
 
 Save as `incoming/look-03.mp4`.
 
-## look-04 · Night bus
+## look-04 · Last train
 
 **Attach, in order** (JPG copies in `incoming/runway-refs/look-04/`):
 
-| 1. Last Train Hoodie · Platform Grey | 2. Back Exit Cargo · Night Bus Blue | 3. Night Cap · Ash |
+| 1. Last Train Hoodie · Platform Grey | 2. Back Exit Cargo · Concrete | 3. Night Cap · Ash |
 |---|---|---|
 | <img src="incoming/runway-refs/look-04/1-hoodie.jpg" width="180" alt="Last Train Hoodie"><br>`1-hoodie.jpg` | <img src="incoming/runway-refs/look-04/2-cargo.jpg" width="180" alt="Back Exit Cargo"><br>`2-cargo.jpg` | <img src="incoming/runway-refs/look-04/3-cap.jpg" width="180" alt="Night Cap"><br>`3-cap.jpg` |
 
 **Step 1, start frame (image, 16:9):**
 
 ```
-Photoreal fashion lookbook still, 16:9. A faceless display mannequin with a smooth matte mid-grey head and hands (no face, no hair) stands far back in a seamless white photo studio: an endless curved white cyclorama wall and floor (#F4F3EF) with no visible corners or horizon, centered, facing the camera, full body visible and small, about one third of the frame height, with lots of empty space around it. The mannequin wears exactly the garments in the reference images: Image 1 is the exact hoodie, mid grey (#8A8A86); Image 2 is the exact cargo trousers, deep navy blue (#26324A); Image 3 is the exact cap, pale ash grey (#B9B7B0). Each garment is worn front-facing exactly as its reference shows it: the same colour, cut, print size and placement, and printed text. Do not add prints that are not visible in the references, and do not change any garment's colour. Plain dark sneakers. Camera locked at chest height, 35mm lens, soft even high-key studio light, a soft contact shadow under the feet, crisp and clean. No other people, no added text or logos.
+Photoreal fashion lookbook still, 16:9. A faceless display mannequin with a smooth matte mid-grey head and hands (no face, no hair) stands far back in a seamless white photo studio: an endless curved white cyclorama wall and floor (#F4F3EF) with no visible corners or horizon, centered, facing the camera, full body visible and small, about one third of the frame height, with lots of empty space around it. The mannequin wears exactly the garments in the reference images: Image 1 is the exact hoodie, mid grey (#8A8A86); Image 2 is the exact cargo trousers, dark concrete grey (#6F6E69); Image 3 is the exact cap, pale ash grey (#B9B7B0). Each garment is worn front-facing exactly as its reference shows it: the same colour, cut, print size and placement, and printed text. Do not add prints that are not visible in the references, and do not change any garment's colour. Plain dark sneakers. Camera locked at chest height, 35mm lens, soft even high-key studio light, a soft contact shadow under the feet, crisp and clean. No other people, no added text or logos.
 ```
 
 **Step 2, walk video (Veo, frames to video, 16:9, 8 s):**

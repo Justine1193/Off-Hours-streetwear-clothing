@@ -18,11 +18,12 @@ const FRAMES = 48
 const FRAMES_PER_STEP = 8
 const HOTSPOT_EVERY = 4
 
+// One colour per look, head to toe (user's rule).
 const LOOKS = [
-  { id: 'look-01', name: 'Last call', items: [['oh-a1-01', 'Toner'], ['oh-b1-01', 'Concrete'], ['oh-b2-01', 'Hi-Vis']] },
-  { id: 'look-02', name: '3AM walk', items: [['oh-a2-02', 'Hi-Vis'], ['oh-b1-02', 'Photocopy'], ['oh-b2-02', 'Night Bus Blue']] },
-  { id: 'look-03', name: 'Lights out', items: [['oh-a1-03', 'Sticker Yellow'], ['oh-b1-03', 'Toner'], ['oh-b2-03', 'Toner']] },
-  { id: 'look-04', name: 'Night bus', items: [['oh-a1-02', 'Platform Grey'], ['oh-b1-04', 'Night Bus Blue'], ['oh-b2-04', 'Ash']] },
+  { id: 'look-01', name: 'Last call', items: [['oh-a1-01', 'Hi-Vis'], ['oh-b1-03', 'Hi-Vis'], ['oh-b2-01', 'Hi-Vis']] },
+  { id: 'look-02', name: '3AM walk', items: [['oh-a2-02', 'Photocopy'], ['oh-b1-02', 'Photocopy'], ['oh-b2-02', 'Photocopy']] },
+  { id: 'look-03', name: 'Night bus', items: [['oh-a1-04', 'Night Bus Blue'], ['oh-b1-04', 'Night Bus Blue'], ['oh-b2-02', 'Night Bus Blue']] },
+  { id: 'look-04', name: 'Last train', items: [['oh-a1-02', 'Platform Grey'], ['oh-b1-04', 'Concrete'], ['oh-b2-04', 'Ash']] },
 ]
 
 const byId = (id) => products.find((p) => p.id === id)
