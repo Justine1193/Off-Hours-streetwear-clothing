@@ -7,16 +7,39 @@
     "name": "Night Shift Hoodie",
     "price": 8800,
     "colors": [
-      { "name": "Toner", "hex": "#161616" },
-      { "name": "Photocopy", "hex": "#E4E1D8" },
-      { "name": "Hi-Vis", "hex": "#FF5A1F" }
+      {
+        "name": "Toner",
+        "hex": "#161616"
+      },
+      {
+        "name": "Photocopy",
+        "hex": "#E4E1D8"
+      },
+      {
+        "name": "Hi-Vis",
+        "hex": "#FF5A1F"
+      }
     ],
-    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
-    "soldOut": ["XXL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOut": [
+      "XXL"
+    ],
     "sizeGuide": "tops",
     "fit": "Boxy, dropped shoulder. Size down for a closer fit.",
     "blurb": "Heavy brushed fleece built for the walk home after close.",
-    "details": ["450gsm brushed-back fleece", "Double-layer hood, no drawcords", "Kangaroo pocket with hidden phone sleeve", "Garment dyed"],
+    "details": [
+      "450gsm brushed-back fleece",
+      "Double-layer hood, no drawcords",
+      "Kangaroo pocket with hidden phone sleeve",
+      "Garment dyed"
+    ],
     "look": 1
   },
   {
@@ -27,15 +50,33 @@
     "name": "Last Train Hoodie",
     "price": 9400,
     "colors": [
-      { "name": "Platform Grey", "hex": "#8A8A86" },
-      { "name": "Toner", "hex": "#161616" }
+      {
+        "name": "Platform Grey",
+        "hex": "#8A8A86"
+      },
+      {
+        "name": "Toner",
+        "hex": "#161616"
+      }
     ],
-    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "soldOut": [],
     "sizeGuide": "tops",
-    "fit": "Relaxed, longer body.",
-    "blurb": "Oversized hood, long cuffs, timetable print down the left sleeve.",
-    "details": ["420gsm loopback cotton", "Screen-printed sleeve graphic", "Ribbed side panels", "Raw-edge hem tab"],
+    "fit": "Oversized and cropped, balloon sleeves. Take your usual size.",
+    "blurb": "Washed-out fleece for the platform at 00:47, after the last one has gone.",
+    "details": [
+      "420gsm washed loopback cotton",
+      "Tall funnel hood, no drawcords",
+      "Curved raw-edge panel seams",
+      "Cracked back print, raised dot sleeve grid"
+    ],
     "look": 2
   },
   {
@@ -46,15 +87,33 @@
     "name": "Lights Out Zip Hoodie",
     "price": 10200,
     "colors": [
-      { "name": "Toner", "hex": "#161616" },
-      { "name": "Sticker Yellow", "hex": "#F4E04D" }
+      {
+        "name": "Toner",
+        "hex": "#161616"
+      },
+      {
+        "name": "Sticker Yellow",
+        "hex": "#F4E04D"
+      }
     ],
-    "sizes": ["S", "M", "L", "XL"],
-    "soldOut": ["S"],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldOut": [
+      "S"
+    ],
     "sizeGuide": "tops",
     "fit": "Regular, cropped at the hip.",
     "blurb": "Two-way zip, so it opens from the bottom when you sit down.",
-    "details": ["400gsm brushed fleece", "Two-way metal zip", "Split kangaroo pocket", "Reflective back tab"],
+    "details": [
+      "400gsm brushed fleece",
+      "Two-way metal zip",
+      "Split kangaroo pocket",
+      "Reflective back tab"
+    ],
     "look": 3
   },
   {
@@ -65,15 +124,33 @@
     "name": "Overtime Hoodie",
     "price": 8200,
     "colors": [
-      { "name": "Photocopy", "hex": "#E4E1D8" },
-      { "name": "Night Bus Blue", "hex": "#26324A" }
+      {
+        "name": "Photocopy",
+        "hex": "#E4E1D8"
+      },
+      {
+        "name": "Night Bus Blue",
+        "hex": "#26324A"
+      }
     ],
-    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
     "soldOut": [],
     "sizeGuide": "tops",
     "fit": "Boxy, dropped shoulder.",
     "blurb": "The everyday one. Lighter fleece, same shape.",
-    "details": ["360gsm fleece", "Flat-knit hood", "Overlocked seams", "Puff-print back hit"],
+    "details": [
+      "360gsm fleece",
+      "Flat-knit hood",
+      "Overlocked seams",
+      "Puff-print back hit"
+    ],
     "look": 4
   },
   {
@@ -84,15 +161,35 @@
     "name": "Graveyard Shift Crew",
     "price": 7200,
     "colors": [
-      { "name": "Toner", "hex": "#161616" },
-      { "name": "Ash", "hex": "#B9B7B0" }
+      {
+        "name": "Toner",
+        "hex": "#161616"
+      },
+      {
+        "name": "Ash",
+        "hex": "#B9B7B0"
+      }
     ],
-    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
-    "soldOut": ["XS"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOut": [
+      "XS"
+    ],
     "sizeGuide": "tops",
     "fit": "Boxy, slightly cropped.",
     "blurb": "Heavy crewneck with a V-insert and a 3AM stamp on the hem.",
-    "details": ["420gsm brushed fleece", "Ribbed V-insert", "Stamped hem tag", "Garment dyed"],
+    "details": [
+      "420gsm brushed fleece",
+      "Ribbed V-insert",
+      "Stamped hem tag",
+      "Garment dyed"
+    ],
     "look": 1
   },
   {
@@ -103,15 +200,30 @@
     "name": "3AM Crew",
     "price": 6800,
     "colors": [
-      { "name": "Hi-Vis", "hex": "#FF5A1F" },
-      { "name": "Photocopy", "hex": "#E4E1D8" }
+      {
+        "name": "Hi-Vis",
+        "hex": "#FF5A1F"
+      },
+      {
+        "name": "Photocopy",
+        "hex": "#E4E1D8"
+      }
     ],
-    "sizes": ["S", "M", "L", "XL"],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "soldOut": [],
     "sizeGuide": "tops",
     "fit": "Regular.",
     "blurb": "Halftone clock graphic, printed slightly off-register on purpose.",
-    "details": ["380gsm loopback cotton", "Two-colour halftone print", "Ribbed cuffs and hem"],
+    "details": [
+      "380gsm loopback cotton",
+      "Two-colour halftone print",
+      "Ribbed cuffs and hem"
+    ],
     "look": 2
   },
   {
@@ -122,15 +234,34 @@
     "name": "Night Bus Crew",
     "price": 7400,
     "colors": [
-      { "name": "Night Bus Blue", "hex": "#26324A" },
-      { "name": "Toner", "hex": "#161616" }
+      {
+        "name": "Night Bus Blue",
+        "hex": "#26324A"
+      },
+      {
+        "name": "Toner",
+        "hex": "#161616"
+      }
     ],
-    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
-    "soldOut": ["XXL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "soldOut": [
+      "XXL"
+    ],
     "sizeGuide": "tops",
     "fit": "Relaxed, longer sleeve.",
     "blurb": "Route-map embroidery across the chest.",
-    "details": ["420gsm fleece", "Tonal chain-stitch embroidery", "Raglan sleeve"],
+    "details": [
+      "420gsm fleece",
+      "Tonal chain-stitch embroidery",
+      "Raglan sleeve"
+    ],
     "look": 3
   },
   {
@@ -141,15 +272,32 @@
     "name": "Static Crew",
     "price": 6400,
     "colors": [
-      { "name": "Ash", "hex": "#B9B7B0" },
-      { "name": "Sticker Yellow", "hex": "#F4E04D" }
+      {
+        "name": "Ash",
+        "hex": "#B9B7B0"
+      },
+      {
+        "name": "Sticker Yellow",
+        "hex": "#F4E04D"
+      }
     ],
-    "sizes": ["S", "M", "L", "XL"],
-    "soldOut": ["XL"],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "soldOut": [
+      "XL"
+    ],
     "sizeGuide": "tops",
     "fit": "Regular.",
     "blurb": "Plain crew with a photocopied noise print on the back.",
-    "details": ["360gsm fleece", "Back print", "Side-seam label"],
+    "details": [
+      "360gsm fleece",
+      "Back print",
+      "Side-seam label"
+    ],
     "look": 4
   },
   {
@@ -160,15 +308,35 @@
     "name": "Clock-Out Cargo",
     "price": 11200,
     "colors": [
-      { "name": "Toner", "hex": "#161616" },
-      { "name": "Concrete", "hex": "#6F6E69" }
+      {
+        "name": "Toner",
+        "hex": "#161616"
+      },
+      {
+        "name": "Concrete",
+        "hex": "#6F6E69"
+      }
     ],
-    "sizes": ["28", "30", "32", "34", "36", "38"],
-    "soldOut": ["38"],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "soldOut": [
+      "38"
+    ],
     "sizeGuide": "bottoms",
     "fit": "Wide leg, mid rise. Toggle hem to stack or taper.",
     "blurb": "Six pockets, ripstop, toggle hem.",
-    "details": ["Cotton-nylon ripstop", "Bellows cargo pockets", "Bungee toggle hem", "Gusseted crotch"],
+    "details": [
+      "Cotton-nylon ripstop",
+      "Bellows cargo pockets",
+      "Bungee toggle hem",
+      "Gusseted crotch"
+    ],
     "look": 1
   },
   {
@@ -179,15 +347,31 @@
     "name": "Late Shift Cargo",
     "price": 10400,
     "colors": [
-      { "name": "Concrete", "hex": "#6F6E69" },
-      { "name": "Photocopy", "hex": "#E4E1D8" }
+      {
+        "name": "Concrete",
+        "hex": "#6F6E69"
+      },
+      {
+        "name": "Photocopy",
+        "hex": "#E4E1D8"
+      }
     ],
-    "sizes": ["28", "30", "32", "34", "36"],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
     "soldOut": [],
     "sizeGuide": "bottoms",
     "fit": "Straight leg, relaxed through the thigh.",
     "blurb": "Twill cargo with a taped side seam.",
-    "details": ["Heavy cotton twill", "Contrast taped side seam", "Snap cargo pockets"],
+    "details": [
+      "Heavy cotton twill",
+      "Contrast taped side seam",
+      "Snap cargo pockets"
+    ],
     "look": 2
   },
   {
@@ -198,15 +382,35 @@
     "name": "Night Market Cargo",
     "price": 11800,
     "colors": [
-      { "name": "Toner", "hex": "#161616" },
-      { "name": "Hi-Vis", "hex": "#FF5A1F" }
+      {
+        "name": "Toner",
+        "hex": "#161616"
+      },
+      {
+        "name": "Hi-Vis",
+        "hex": "#FF5A1F"
+      }
     ],
-    "sizes": ["28", "30", "32", "34", "36", "38"],
-    "soldOut": ["28"],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "soldOut": [
+      "28"
+    ],
     "sizeGuide": "bottoms",
     "fit": "Parachute shape, elastic waist with drawcord.",
     "blurb": "Light nylon that packs into its own back pocket.",
-    "details": ["Crinkle nylon", "Packable into back pocket", "Elastic drawcord waist", "Reflective piping"],
+    "details": [
+      "Crinkle nylon",
+      "Packable into back pocket",
+      "Elastic drawcord waist",
+      "Reflective piping"
+    ],
     "look": 3
   },
   {
@@ -217,15 +421,31 @@
     "name": "Back Exit Cargo",
     "price": 9800,
     "colors": [
-      { "name": "Night Bus Blue", "hex": "#26324A" },
-      { "name": "Concrete", "hex": "#6F6E69" }
+      {
+        "name": "Night Bus Blue",
+        "hex": "#26324A"
+      },
+      {
+        "name": "Concrete",
+        "hex": "#6F6E69"
+      }
     ],
-    "sizes": ["30", "32", "34", "36"],
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
     "soldOut": [],
     "sizeGuide": "bottoms",
     "fit": "Relaxed taper.",
     "blurb": "Carpenter loop, knee panels, one big thigh pocket.",
-    "details": ["Cotton canvas", "Articulated knee panels", "Hammer loop", "Bar-tacked stress points"],
+    "details": [
+      "Cotton canvas",
+      "Articulated knee panels",
+      "Hammer loop",
+      "Bar-tacked stress points"
+    ],
     "look": 4
   },
   {
@@ -236,15 +456,27 @@
     "name": "Closing Time Cap",
     "price": 3800,
     "colors": [
-      { "name": "Toner", "hex": "#161616" },
-      { "name": "Hi-Vis", "hex": "#FF5A1F" }
+      {
+        "name": "Toner",
+        "hex": "#161616"
+      },
+      {
+        "name": "Hi-Vis",
+        "hex": "#FF5A1F"
+      }
     ],
-    "sizes": ["One size"],
+    "sizes": [
+      "One size"
+    ],
     "soldOut": [],
     "sizeGuide": "caps",
     "fit": "Unstructured six-panel, adjustable strap.",
     "blurb": "Washed six-panel with a sticker-patch front.",
-    "details": ["Washed cotton twill", "Woven sticker patch", "Metal slide buckle"],
+    "details": [
+      "Washed cotton twill",
+      "Woven sticker patch",
+      "Metal slide buckle"
+    ],
     "look": 1
   },
   {
@@ -255,15 +487,27 @@
     "name": "Off Duty Cap",
     "price": 3600,
     "colors": [
-      { "name": "Photocopy", "hex": "#E4E1D8" },
-      { "name": "Night Bus Blue", "hex": "#26324A" }
+      {
+        "name": "Photocopy",
+        "hex": "#E4E1D8"
+      },
+      {
+        "name": "Night Bus Blue",
+        "hex": "#26324A"
+      }
     ],
-    "sizes": ["One size"],
+    "sizes": [
+      "One size"
+    ],
     "soldOut": [],
     "sizeGuide": "caps",
     "fit": "Low-profile, curved brim.",
     "blurb": "Embroidered OFF DUTY across the back strap.",
-    "details": ["Brushed cotton", "Back strap embroidery", "Tonal eyelets"],
+    "details": [
+      "Brushed cotton",
+      "Back strap embroidery",
+      "Tonal eyelets"
+    ],
     "look": 2
   },
   {
@@ -274,15 +518,27 @@
     "name": "Lights Out Five-Panel",
     "price": 4200,
     "colors": [
-      { "name": "Toner", "hex": "#161616" },
-      { "name": "Sticker Yellow", "hex": "#F4E04D" }
+      {
+        "name": "Toner",
+        "hex": "#161616"
+      },
+      {
+        "name": "Sticker Yellow",
+        "hex": "#F4E04D"
+      }
     ],
-    "sizes": ["One size"],
+    "sizes": [
+      "One size"
+    ],
     "soldOut": [],
     "sizeGuide": "caps",
     "fit": "Flat brim, structured front panel.",
     "blurb": "Ripstop five-panel with a reflective front panel.",
-    "details": ["Nylon ripstop", "Reflective front panel", "Bungee back closure"],
+    "details": [
+      "Nylon ripstop",
+      "Reflective front panel",
+      "Bungee back closure"
+    ],
     "look": 3
   },
   {
@@ -293,15 +549,27 @@
     "name": "Night Cap",
     "price": 3400,
     "colors": [
-      { "name": "Ash", "hex": "#B9B7B0" },
-      { "name": "Toner", "hex": "#161616" }
+      {
+        "name": "Ash",
+        "hex": "#B9B7B0"
+      },
+      {
+        "name": "Toner",
+        "hex": "#161616"
+      }
     ],
-    "sizes": ["One size"],
+    "sizes": [
+      "One size"
+    ],
     "soldOut": [],
     "sizeGuide": "caps",
     "fit": "Unstructured dad cap.",
     "blurb": "Yes, it's called the Night Cap. Moon embroidery on the side.",
-    "details": ["Garment-washed cotton", "Side embroidery", "Brass buckle"],
+    "details": [
+      "Garment-washed cotton",
+      "Side embroidery",
+      "Brass buckle"
+    ],
     "look": 4
   }
 ]

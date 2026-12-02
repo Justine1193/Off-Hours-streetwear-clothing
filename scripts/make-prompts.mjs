@@ -24,7 +24,7 @@ export const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/
 export const fileName = (p, colour, view) => `${p.slug}--${slug(colour)}--${view}.png`
 
 function inks(c) {
-  const light = ['Photocopy', 'Ash', 'Sticker Yellow', 'Hi-Vis', 'Platform Grey'].includes(c.name)
+  const light = ['Photocopy', 'Ash', 'Sticker Yellow', 'Hi-Vis'].includes(c.name)
   const ink = light ? BLACK : CREAM
   const accent = c.name === 'Hi-Vis' ? BLACK : ORANGE
   // off-white garments need a darker backdrop or they vanish into it
@@ -36,7 +36,9 @@ function inks(c) {
 
 const GARMENT = {
   hoodie: (p) =>
-    p.id === 'oh-a1-03'
+    p.id === 'oh-a1-02'
+      ? 'A heavyweight oversized cropped hoodie, washed and faded garment-dyed fleece, tall funnel hood standing up, curved arched raw-edge panel seams across the chest and back yoke, wide balloon sleeves gathered at the cuffs, no drawcords, no pocket'
+      : p.id === 'oh-a1-03'
       ? 'A heavyweight full-zip hoodie, boxy cropped fit, dropped shoulders, oversized double-layer hood with no drawcords, silver two-way metal zip, ribbed cuffs and hem'
       : 'A heavyweight pullover hoodie, boxy fit, dropped shoulders, double-layer hood with no drawcords, kangaroo pocket, ribbed cuffs and hem',
   crew: () => 'A heavyweight crewneck sweatshirt, boxy fit, dropped shoulders, ribbed collar, cuffs and hem',

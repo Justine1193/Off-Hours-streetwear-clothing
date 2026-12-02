@@ -7,9 +7,10 @@ export const DESIGNS = {
     front: 'a medium-size screen-printed wordmark on the left chest reading exactly "OFF HOURS" in tall condensed sans-serif capitals, {ink} ink',
     back: 'a large halftone-dot clock face centered on the upper back with hands pointing to 3:00, printed in {ink} ink; directly under it the words "NIGHT SHIFT" in very large tall condensed sans-serif capitals, {ink}; under that a small rectangular {accent} label strip with the text "DROP 01 · A1" in monospace',
   },
+  // Style taken from a user reference (washed, cut-and-sew, cracked print); the sigil, figure and words are our own.
   'oh-a1-02': {
-    front: 'a small left-chest print reading exactly "LAST TRAIN" in clean rail-signage sans-serif capitals, {ink}; down the left sleeve, a printed train-line route: a straight {accent} line with five round station dots',
-    back: 'a large departure-board graphic on the back: the words "LAST TRAIN" in big split-flap style capital letters, {ink} on dark tiles, and under it the time "00:47" in {accent}',
+    front: 'a small faded {ink} sigil centered on the chest just below the curved yoke seam: a thin four-pointed star made from two crossed clock hands with a small circle at the center; on the upper left sleeve, a grid of raised tonal puff-print dots, three across and five down, like station stops on a route map',
+    back: 'a large faded, slightly cracked {ink} screen print centered on the back: a small illustrated lone figure in a long coat standing at the edge of an empty train platform, looking down the tracks; beside the figure, stacked lowercase serif words reading exactly "the" "last" "train" "already" "left", the word "last" much larger than the others; under it two lines of tiny fine-print text too small to read; the raised tonal dot grid continues on the left sleeve',
   },
   'oh-a1-03': {
     front: 'a bold raised puff-print graphic in {ink}: two long tapered shapes like clock hands sweep up from each cuff along the sleeves and across the chest, their pointed tips meeting just below the collar on either side of the zip, symmetrical; smooth thick puff texture',
