@@ -3,6 +3,7 @@ import { Routes, Route, useLocation } from 'react-router-dom'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import BagDrawer from './components/BagDrawer'
+import BagPill from './components/BagPill'
 import { Grain } from './components/zine/Zine'
 import Home from './pages/Home'
 import Product from './pages/Product'
@@ -56,6 +57,7 @@ export default function App() {
       </main>
       <Footer />
       <BagDrawer />
+      <BagPill />
       <Grain />
     </>
   )

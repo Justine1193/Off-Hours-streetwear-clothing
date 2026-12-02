@@ -1,0 +1,340 @@
+/* =====================================================================
+   Runway (pinned canvas image sequence)
+   ===================================================================== */
+.runway {
+  position: relative;
+  height: 100svh;
+  overflow: hidden;
+  background: #5f5e5a;
+  color: var(--toner);
+}
+.runway__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+/* photocopy dot screen over the footage */
+.runway__screen {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle, rgb(17 17 17 / 0.22) 0.9px, transparent 1.5px) 0 0 / 5px 5px;
+  mix-blend-mode: multiply;
+}
+.runway__wipe {
+  --dot: 0px;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: radial-gradient(circle, var(--paper) var(--dot), transparent calc(var(--dot) + 0.6px)) 50% 50% / 18px 18px;
+}
+.runway__hud {
+  position: absolute;
+  top: calc(var(--header-h) + 1rem);
+  left: var(--gutter);
+  right: var(--gutter);
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  pointer-events: none;
+}
+.runway__look {
+  display: flex;
+  flex-direction: column;
+  margin: 0.9rem 0 0;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: var(--step--1);
+}
+.runway__look-name {
+  font-family: var(--font-display);
+  font-size: var(--step-3);
+  letter-spacing: 0;
+  line-height: 0.9;
+}
+.runway__ai {
+  max-width: 15rem;
+}
+.runway__spots {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+.runway__spots[hidden] {
+  display: none;
+}
+.runway.is-wiping .runway__spots {
+  visibility: hidden;
+}
+.runway__spot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: -1.1rem 0 0 -1.1rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  pointer-events: auto;
+  will-change: transform;
+}
+.runway__spot-dot {
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border: 2px solid var(--toner);
+  border-radius: 50%;
+  background: var(--accent);
+  font-weight: 700;
+  font-size: 1.2rem;
+  box-shadow: 0 0 0 0 rgb(255 90 31 / 0.6);
+  animation: spot-ping 2.2s infinite;
+}
+.runway__spot-label {
+  padding: 0.25rem 0.5rem;
+  border: 1.5px solid var(--toner);
+  background: var(--paper);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity 0.15s, transform 0.15s;
+}
+.runway__spot-label em {
+  font-style: normal;
+  color: var(--muted);
+}
+.runway__spot:hover .runway__spot-label,
+.runway__spot:focus-visible .runway__spot-label {
+  opacity: 1;
+  transform: none;
+}
+@keyframes spot-ping {
+  70% {
+    box-shadow: 0 0 0 12px rgb(255 90 31 / 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgb(255 90 31 / 0);
+  }
+}
+.runway__hint,
+.runway__loading {
+  position: absolute;
+  z-index: 3;
+  bottom: 1.4rem;
+  margin: 0;
+  font-size: var(--step--1);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.runway__hint {
+  left: var(--gutter);
+  padding: 0.2rem 0.5rem;
+  background: var(--paper);
+  border: 1.5px solid var(--toner);
+}
+.runway__loading {
+  right: var(--gutter);
+  color: var(--paper);
+}
+.runway__bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  height: 5px;
+  background: rgb(17 17 17 / 0.35);
+}
+.runway__bar span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+@media (max-width: 760px) {
+  .runway__ai {
+    max-width: 9.5rem;
+    font-size: 0.6rem;
+  }
+  .runway__look-name {
+    font-size: var(--step-2);
+  }
+  .runway__spot-dot {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+  /* clear of the bag pill in the bottom-right corner */
+  .runway__hint {
+    bottom: 5rem;
+  }
+}
+
+/* reduced-motion version: four stills, no pinning */
+.runway-static {
+  padding: clamp(3rem, 8vw, 6rem) var(--gutter);
+  border-top: 2px solid var(--toner);
+}
+.runway-static__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  margin-bottom: 2rem;
+}
+.runway-static__title {
+  font-size: var(--step-3);
+}
+.runway-static__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  gap: 2rem var(--gutter);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.runway-static__look img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border: 2px solid var(--toner);
+}
+.runway-static__name {
+  margin: 0.75rem 0 0.25rem;
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  text-transform: uppercase;
+}
+.runway-static__items {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* =====================================================================
+   Quick view
+   ===================================================================== */
+.modal.modal--center:has(.quick-view) {
+  width: min(52rem, calc(100% - 2rem));
+}
+.quick-view {
+  padding: 1rem 1.5rem 1.5rem;
+}
+.quick-view__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.quick-view__kicker {
+  margin: 0;
+  font-size: var(--step--1);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+.quick-view__body {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  gap: 1.5rem;
+}
+.quick-view__media {
+  align-self: start;
+  border: 2px solid var(--toner);
+}
+.quick-view__name {
+  margin-bottom: 0.6rem;
+  font-size: var(--step-3);
+}
+.quick-view__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.quick-view__added {
+  margin: 0;
+  font-weight: 700;
+}
+@media (max-width: 640px) {
+  .quick-view__body {
+    grid-template-columns: 1fr;
+  }
+  .quick-view__media {
+    max-width: 10rem;
+  }
+}
+
+/* =====================================================================
+   Bag pill
+   ===================================================================== */
+.bag-pill {
+  position: fixed;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 30;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.4rem 0.9rem 0.4rem 0.4rem;
+  border: 2px solid var(--toner);
+  border-radius: 999px;
+  background: var(--paper);
+  font-weight: 700;
+  text-transform: uppercase;
+  box-shadow: 3px 4px 0 var(--toner);
+  cursor: pointer;
+  animation: pill-in 0.35s var(--ease-out);
+}
+.bag-pill:hover {
+  background: var(--sticker);
+}
+.bag-pill__count {
+  display: grid;
+  place-items: center;
+  min-width: 2rem;
+  height: 2rem;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  background: var(--accent);
+  animation: pill-bump 0.45s var(--ease-out);
+}
+.bag-pill__total {
+  font-weight: 400;
+}
+@keyframes pill-in {
+  from {
+    transform: translateY(150%);
+  }
+}
+@keyframes pill-bump {
+  40% {
+    transform: scale(1.35) rotate(-8deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bag-pill,
+  .bag-pill__count,
+  .runway__spot-dot {
+    animation: none;
+  }
+  .runway__spot-label {
+    transition: none;
+  }
+}

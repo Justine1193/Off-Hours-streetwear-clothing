@@ -6,6 +6,8 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+  /* keeps width stable when a modal hides the scrollbar, so pinned ScrollTriggers don't jump */
+  scrollbar-gutter: stable;
   scroll-padding-top: var(--header-h);
 }
 

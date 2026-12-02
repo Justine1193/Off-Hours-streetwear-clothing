@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import { useLocation } from 'react-router-dom'
 import ProductCard from '../components/ProductCard'
 import ChapterOpener from '../components/ChapterOpener'
+import Runway from '../components/Runway'
 import { Sticker, Tape, LabelStrip, Scribble } from '../components/zine/Zine'
 import { chapters, productsByChapter } from '../lib/catalog'
 import { ScrollTrigger, gsap } from '../lib/gsap'
@@ -79,6 +80,8 @@ export default function Home() {
         </Sticker>
         <Tape className="intro__tape" rotate={-12} />
       </section>
+
+      <Runway />
 
       <section className="tracklist" aria-labelledby="tracklist-title">
         <div className="tracklist__head">

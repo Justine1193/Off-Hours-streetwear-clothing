@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "src/styles/zine.css"
+        ],
+        "createdAt": "2026-12-02T10:20:33.348Z",
+        "reason": "Claude triage: L447 is .halftone-wipe::after, a full-width 6px paper strip that hides the seam under the chapter opener's halftone wipe, not a coloured side border on a card"
+      }
+    ]
+  }
+}

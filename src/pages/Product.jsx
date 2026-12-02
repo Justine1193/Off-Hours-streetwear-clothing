@@ -1,7 +1,8 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import GarmentArt from '../components/GarmentArt'
 import SizeGuide from '../components/SizeGuide'
+import ProductOptions from '../components/ProductOptions'
 import { Tape, PriceTag } from '../components/zine/Zine'
 import NotFound from './NotFound'
 import { chapters, getProductBySlug } from '../lib/catalog'
@@ -26,6 +27,7 @@ function ProductView({ product }) {
   const [view, setView] = useState(0)
   const [guideOpen, setGuideOpen] = useState(false)
   const [sizeError, setSizeError] = useState(false)
+  const sizeRef = useRef(null)
 
   const color = product.colors.find((c) => c.name === colorName)
   const chapter = chapters.find((c) => c.code === product.chapter)
@@ -33,7 +35,7 @@ function ProductView({ product }) {
   const onAdd = () => {
     if (!size) {
       setSizeError(true)
-      document.getElementById('size-picker')?.focus()
+      sizeRef.current?.focus()
       return
     }
     add({ id: product.id, color: color.name, size })
@@ -77,64 +79,19 @@ function ProductView({ product }) {
           </p>
           <p className="pdp__blurb">{product.blurb}</p>
 
-          <fieldset className="picker">
-            <legend>
-              Colour: <strong>{color.name}</strong>
-            </legend>
-            <div className="swatches">
-              {product.colors.map((c) => (
-                <label key={c.name} className="swatch" title={c.name}>
-                  <input
-                    type="radio"
-                    name="color"
-                    value={c.name}
-                    checked={c.name === colorName}
-                    onChange={() => setColorName(c.name)}
-                  />
-                  <span className="swatch__chip" style={{ background: c.hex }} />
-                  <span className="visually-hidden">{c.name}</span>
-                </label>
-              ))}
-            </div>
-          </fieldset>
-
-          <fieldset className="picker" id="size-picker" tabIndex={-1} aria-describedby={sizeError ? 'size-error' : undefined}>
-            <legend className="picker__legend-row">
-              <span>
-                Size{size ? <>: <strong>{size}</strong></> : ''}
-              </span>
-              <button type="button" className="text-button" onClick={() => setGuideOpen(true)}>
-                Size guide
-              </button>
-            </legend>
-            <div className="sizes">
-              {product.sizes.map((s) => {
-                const soldOut = product.soldOut.includes(s)
-                return (
-                  <label key={s} className={`size ${soldOut ? 'size--out' : ''}`}>
-                    <input
-                      type="radio"
-                      name="size"
-                      value={s}
-                      checked={size === s}
-                      disabled={soldOut}
-                      onChange={() => {
-                        setSize(s)
-                        setSizeError(false)
-                      }}
-                    />
-                    <span>{s}</span>
-                    {soldOut && <span className="visually-hidden"> (sold out)</span>}
-                  </label>
-                )
-              })}
-            </div>
-            {sizeError && (
-              <p id="size-error" className="picker__error" role="alert">
-                Pick a size first.
-              </p>
-            )}
-          </fieldset>
+          <ProductOptions
+            product={product}
+            colorName={colorName}
+            onColor={setColorName}
+            size={size}
+            onSize={(s) => {
+              setSize(s)
+              setSizeError(false)
+            }}
+            sizeError={sizeError}
+            onSizeGuide={() => setGuideOpen(true)}
+            sizeRef={sizeRef}
+          />
 
           <p className="pdp__fit">
             <strong>Fit:</strong> {product.fit}

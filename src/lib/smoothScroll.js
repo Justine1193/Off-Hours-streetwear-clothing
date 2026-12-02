@@ -50,9 +50,14 @@ export function scrollToId(id, { immediate = false } = {}) {
   else el.scrollIntoView({ block: 'start' })
 }
 
-/** Lenis must stop while a modal is open, otherwise the page scrolls behind it. */
+/**
+ * Lenis must stop while a modal is open, otherwise the page scrolls behind it.
+ * Counted, because modals can stack (size guide on top of quick view).
+ */
+let locks = 0
 export function setScrollLocked(locked) {
+  locks = Math.max(0, locks + (locked ? 1 : -1))
   if (!lenis) return
-  if (locked) lenis.stop()
+  if (locks > 0) lenis.stop()
   else lenis.start()
 }
