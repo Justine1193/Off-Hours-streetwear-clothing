@@ -3,6 +3,7 @@ import { useLocation } from 'react-router-dom'
 import ProductCard from '../components/ProductCard'
 import ChapterOpener from '../components/ChapterOpener'
 import Runway from '../components/Runway'
+import Countdown from '../components/Countdown'
 import { Sticker, Tape, LabelStrip, Scribble } from '../components/zine/Zine'
 import { chapters, productsByChapter } from '../lib/catalog'
 import { ScrollTrigger, gsap } from '../lib/gsap'
@@ -48,6 +49,7 @@ export default function Home() {
 
   return (
     <div ref={rootRef}>
+      <Countdown />
       <section className="intro" aria-labelledby="intro-title">
         <div className="intro__meta">
           <LabelStrip>Drop 01 · Winter</LabelStrip>

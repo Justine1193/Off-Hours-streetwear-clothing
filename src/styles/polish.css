@@ -1,0 +1,67 @@
+/* small uppercase kicker labels (status pages, product chapter) */
+.pdp__chapter,
+.status-page__kicker {
+  margin: 0;
+  font-size: var(--step--1);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+/* =====================================================================
+   Countdown opener
+   ===================================================================== */
+.countdown {
+  --dot: 13px; /* toner dots fully merged; shrinking them reveals the page */
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, var(--toner) var(--dot), transparent calc(var(--dot) + 0.6px)) 50% 50% / 18px 18px;
+  color: var(--paper);
+  cursor: pointer;
+}
+.countdown__stage {
+  display: grid;
+  place-items: center;
+}
+.countdown__num {
+  grid-area: 1 / 1;
+  visibility: hidden;
+  font-family: var(--font-display);
+  font-size: clamp(9rem, 38vw, 34rem);
+  line-height: 0.8;
+}
+.countdown__num:nth-child(2) {
+  color: var(--accent);
+}
+.countdown__num--drop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: clamp(6rem, 24vw, 22rem);
+  text-transform: uppercase;
+}
+.countdown__num--drop small {
+  margin-top: 1rem;
+  padding: 0.3rem 0.7rem;
+  background: var(--accent);
+  color: var(--toner);
+  font-family: var(--font-mono);
+  font-size: clamp(0.8rem, 1.5vw, 1.1rem);
+  font-weight: 700;
+  letter-spacing: 0.25em;
+}
+.countdown__skip {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 0;
+  right: 0;
+  margin: 0;
+  text-align: center;
+  font-size: var(--step--1);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #8f8d86;
+}

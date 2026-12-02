@@ -22,6 +22,8 @@ export function initSmoothScroll() {
   onTick = (time) => lenis?.raf(time * 1000)
   gsap.ticker.add(onTick)
   gsap.ticker.lagSmoothing(0)
+  // A child (e.g. the intro countdown) may have locked scroll before Lenis existed.
+  if (locks > 0) lenis.stop()
   return lenis
 }
 
