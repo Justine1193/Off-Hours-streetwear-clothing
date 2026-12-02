@@ -11,13 +11,9 @@ const runway = read('src/data/runway.json')
 const products = read('src/data/products.json')
 const photos = read('src/data/productPhotos.json')
 
-// One setting per look, same camera set-up everywhere so the walks line up.
-const SETTING = {
-  'look-01': 'an empty back alley behind a closed bar at night, wet concrete, one warm light over a back door',
-  'look-02': 'an empty city street at 3am, closed shutters, sodium streetlights, light haze',
-  'look-03': 'a long empty concrete corridor lit by a row of fluorescent tubes',
-  'look-04': 'an empty night bus stop on a quiet road, glowing shelter light, a bus pulling away far behind',
-}
+// One studio for every look (user's choice): a clean white cyclorama, so the walks line up.
+const STUDIO =
+  'a seamless white photo studio: an endless curved white cyclorama wall and floor (#F4F3EF) with no visible corners or horizon'
 const COLOUR_WORDS = {
   Toner: 'near-black', Photocopy: 'warm off-white', 'Hi-Vis': 'bright hi-vis orange', 'Platform Grey': 'mid grey',
   'Sticker Yellow': 'bright sticker yellow', 'Night Bus Blue': 'deep navy blue', Ash: 'pale ash grey', Concrete: 'dark concrete grey',
@@ -69,11 +65,11 @@ for (const look of runway.looks) {
   )
   lines.push('', '**Step 1, start frame (image, 16:9):**', '', '```')
   lines.push(
-    `Photoreal fashion lookbook still, 16:9. A faceless display mannequin with a smooth matte light-grey head and hands (no face, no hair) stands at the far end of ${SETTING[look.id]}, centered, facing the camera, full body visible and small, about one third of the frame height, with lots of empty space around it. The mannequin wears exactly the garments in the reference images: ${refs}. Each garment is worn front-facing exactly as its reference shows it: the same colour, cut, print size and placement, and printed text. Do not add prints that are not visible in the references, and do not change any garment's colour. Plain dark sneakers. Camera locked at chest height, 35mm lens, cinematic night lighting, soft film grain. No other people, no added text or logos.`,
+    `Photoreal fashion lookbook still, 16:9. A faceless display mannequin with a smooth matte mid-grey head and hands (no face, no hair) stands far back in ${STUDIO}, centered, facing the camera, full body visible and small, about one third of the frame height, with lots of empty space around it. The mannequin wears exactly the garments in the reference images: ${refs}. Each garment is worn front-facing exactly as its reference shows it: the same colour, cut, print size and placement, and printed text. Do not add prints that are not visible in the references, and do not change any garment's colour. Plain dark sneakers. Camera locked at chest height, 35mm lens, soft even high-key studio light, a soft contact shadow under the feet, crisp and clean. No other people, no added text or logos.`,
   )
   lines.push('```', '', '**Step 2, walk video (Veo, frames to video, 16:9, 8 s):**', '', '```')
   lines.push(
-    `The faceless mannequin walks steadily straight toward the camera with a calm, natural runway walk, arms swinging slightly. The camera stays locked off at chest height, no cuts, no camera movement. By the end the mannequin is close, centered, filling the frame from the top of the head to just below the knees. The garments stay exactly as in the start frame: same colours, prints and text, with natural fabric movement. Nothing else moves except light flicker. No other people, no added text.`,
+    `The faceless mannequin walks steadily straight toward the camera with a calm, natural runway walk, arms swinging slightly. The camera stays locked off at chest height, no cuts, no camera movement. By the end the mannequin is close, centered, filling the frame from the top of the head to just below the knees. The garments stay exactly as in the start frame: same colours, prints and text, with natural fabric movement. The white studio stays empty and unchanged. No other people, no added text.`,
   )
   lines.push('```', '', `Save as \`incoming/${look.id}.mp4\`.`, '')
 }
