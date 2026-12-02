@@ -60,8 +60,8 @@ export default function GarmentArt({ productId, kind, color, view = 'front', lab
         <img
           src={photo}
           alt={`AI-generated product photo of the ${color.name} ${kind}, ${view} view`}
-          width="1200"
-          height="1500"
+          width="768"
+          height="960"
           loading="lazy"
           decoding="async"
         />

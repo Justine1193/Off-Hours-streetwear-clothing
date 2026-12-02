@@ -1,5 +1,130 @@
 {
+  "oh-a1-01:Hi-Vis": {
+    "back": "/products/oh-a1-01-hi-vis-back.webp",
+    "front": "/products/oh-a1-01-hi-vis-front.webp"
+  },
   "oh-a1-01:Toner": {
-    "front": "/products/oh-a1-01-toner.webp"
+    "front": "/products/oh-a1-01-toner-front.webp",
+    "back": "/products/oh-a1-01-toner-back.webp"
+  },
+  "oh-a1-02:Platform Grey": {
+    "back": "/products/oh-a1-02-platform-grey-back.webp",
+    "front": "/products/oh-a1-02-platform-grey-front.webp"
+  },
+  "oh-a1-02:Toner": {
+    "back": "/products/oh-a1-02-toner-back.webp",
+    "front": "/products/oh-a1-02-toner-front.webp"
+  },
+  "oh-a1-03:Sticker Yellow": {
+    "back": "/products/oh-a1-03-sticker-yellow-back.webp",
+    "front": "/products/oh-a1-03-sticker-yellow-front.webp"
+  },
+  "oh-a1-03:Toner": {
+    "back": "/products/oh-a1-03-toner-back.webp",
+    "front": "/products/oh-a1-03-toner-front.webp"
+  },
+  "oh-a1-04:Night Bus Blue": {
+    "back": "/products/oh-a1-04-night-bus-blue-back.webp",
+    "front": "/products/oh-a1-04-night-bus-blue-front.webp"
+  },
+  "oh-a1-04:Photocopy": {
+    "back": "/products/oh-a1-04-photocopy-back.webp",
+    "front": "/products/oh-a1-04-photocopy-front.webp"
+  },
+  "oh-a2-01:Ash": {
+    "back": "/products/oh-a2-01-ash-back.webp",
+    "front": "/products/oh-a2-01-ash-front.webp"
+  },
+  "oh-a2-01:Toner": {
+    "back": "/products/oh-a2-01-toner-back.webp",
+    "front": "/products/oh-a2-01-toner-front.webp"
+  },
+  "oh-a2-02:Hi-Vis": {
+    "back": "/products/oh-a2-02-hi-vis-back.webp",
+    "front": "/products/oh-a2-02-hi-vis-front.webp"
+  },
+  "oh-a2-02:Photocopy": {
+    "back": "/products/oh-a2-02-photocopy-back.webp",
+    "front": "/products/oh-a2-02-photocopy-front.webp"
+  },
+  "oh-a2-03:Night Bus Blue": {
+    "back": "/products/oh-a2-03-night-bus-blue-back.webp",
+    "front": "/products/oh-a2-03-night-bus-blue-front.webp"
+  },
+  "oh-a2-03:Toner": {
+    "back": "/products/oh-a2-03-toner-back.webp",
+    "front": "/products/oh-a2-03-toner-front.webp"
+  },
+  "oh-a2-04:Ash": {
+    "back": "/products/oh-a2-04-ash-back.webp",
+    "front": "/products/oh-a2-04-ash-front.webp"
+  },
+  "oh-a2-04:Sticker Yellow": {
+    "back": "/products/oh-a2-04-sticker-yellow-back.webp",
+    "front": "/products/oh-a2-04-sticker-yellow-front.webp"
+  },
+  "oh-b1-01:Concrete": {
+    "back": "/products/oh-b1-01-concrete-back.webp",
+    "front": "/products/oh-b1-01-concrete-front.webp"
+  },
+  "oh-b1-01:Toner": {
+    "back": "/products/oh-b1-01-toner-back.webp",
+    "front": "/products/oh-b1-01-toner-front.webp"
+  },
+  "oh-b1-02:Concrete": {
+    "back": "/products/oh-b1-02-concrete-back.webp",
+    "front": "/products/oh-b1-02-concrete-front.webp"
+  },
+  "oh-b1-02:Photocopy": {
+    "back": "/products/oh-b1-02-photocopy-back.webp",
+    "front": "/products/oh-b1-02-photocopy-front.webp"
+  },
+  "oh-b1-03:Hi-Vis": {
+    "back": "/products/oh-b1-03-hi-vis-back.webp",
+    "front": "/products/oh-b1-03-hi-vis-front.webp"
+  },
+  "oh-b1-03:Toner": {
+    "back": "/products/oh-b1-03-toner-back.webp",
+    "front": "/products/oh-b1-03-toner-front.webp"
+  },
+  "oh-b1-04:Concrete": {
+    "back": "/products/oh-b1-04-concrete-back.webp",
+    "front": "/products/oh-b1-04-concrete-front.webp"
+  },
+  "oh-b1-04:Night Bus Blue": {
+    "back": "/products/oh-b1-04-night-bus-blue-back.webp",
+    "front": "/products/oh-b1-04-night-bus-blue-front.webp"
+  },
+  "oh-b2-01:Hi-Vis": {
+    "back": "/products/oh-b2-01-hi-vis-back.webp",
+    "front": "/products/oh-b2-01-hi-vis-front.webp"
+  },
+  "oh-b2-01:Toner": {
+    "back": "/products/oh-b2-01-toner-back.webp",
+    "front": "/products/oh-b2-01-toner-front.webp"
+  },
+  "oh-b2-02:Night Bus Blue": {
+    "back": "/products/oh-b2-02-night-bus-blue-back.webp",
+    "front": "/products/oh-b2-02-night-bus-blue-front.webp"
+  },
+  "oh-b2-02:Photocopy": {
+    "back": "/products/oh-b2-02-photocopy-back.webp",
+    "front": "/products/oh-b2-02-photocopy-front.webp"
+  },
+  "oh-b2-03:Sticker Yellow": {
+    "back": "/products/oh-b2-03-sticker-yellow-back.webp",
+    "front": "/products/oh-b2-03-sticker-yellow-front.webp"
+  },
+  "oh-b2-03:Toner": {
+    "back": "/products/oh-b2-03-toner-back.webp",
+    "front": "/products/oh-b2-03-toner-front.webp"
+  },
+  "oh-b2-04:Ash": {
+    "back": "/products/oh-b2-04-ash-back.webp",
+    "front": "/products/oh-b2-04-ash-front.webp"
+  },
+  "oh-b2-04:Toner": {
+    "back": "/products/oh-b2-04-toner-back.webp",
+    "front": "/products/oh-b2-04-toner-front.webp"
   }
 }

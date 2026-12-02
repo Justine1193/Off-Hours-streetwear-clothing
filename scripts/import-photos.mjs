@@ -33,7 +33,8 @@ const skipped = []
 let imported = 0
 
 for (const file of files) {
-  const m = file.match(/^(.+?)--(.+?)--(front|back)\.(png|jpe?g|webp)$/i)
+  // Flow adds a random code ("_31fae361") and sometimes keeps a typed ".png" before the real extension
+  const m = file.match(/^(.+?)--(.+?)--(front|back)(?:\.png)?(?:_[0-9a-f]{6,})?\.(png|jpe?g|webp)$/i)
   const product = m && products.find((p) => p.slug === m[1].toLowerCase())
   const colour = product && product.colors.find((c) => slug(c.name) === m[2].toLowerCase())
   if (!colour) {
@@ -44,7 +45,7 @@ for (const file of files) {
   const outName = `${product.id}-${slug(colour.name)}-${view}.webp`
   const res = spawnSync('ffmpeg', [
     '-loglevel', 'error', '-y', '-i', path.join(incoming, file),
-    '-vf', "crop='min(iw,ih*4/5)':'min(ih,iw*5/4)',scale=1200:1500",
+    '-vf', "crop='min(iw,ih*4/5)':'min(ih,iw*5/4)',scale='min(1200,iw)':-2",
     '-c:v', 'libwebp', '-quality', '82', path.join(outDir, outName),
   ], { encoding: 'utf8' })
   if (res.status !== 0) {
