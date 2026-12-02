@@ -15,7 +15,7 @@ Download the video as `incoming/look-0N.mp4` (Flow's extra code in the name is f
 
 | 1. Night Shift Hoodie · Hi-Vis | 2. Night Market Cargo · Hi-Vis | 3. Closing Time Cap · Hi-Vis |
 |---|---|---|
-| <img src="incoming/runway-refs/look-01/1-hoodie.jpg" width="180" alt="Night Shift Hoodie"><br>`1-hoodie.jpg` | <img src="incoming/runway-refs/look-01/2-cargo.jpg" width="180" alt="Night Market Cargo"><br>`2-cargo.jpg` | <img src="incoming/runway-refs/look-01/3-cap.jpg" width="180" alt="Closing Time Cap"><br>`3-cap.jpg` |
+| <img src="incoming/runway-refs/look-01/1-night-shift-hoodie-hi-vis.jpg" width="180" alt="Night Shift Hoodie"><br>`1-night-shift-hoodie-hi-vis.jpg` | <img src="incoming/runway-refs/look-01/2-night-market-cargo-hi-vis.jpg" width="180" alt="Night Market Cargo"><br>`2-night-market-cargo-hi-vis.jpg` | <img src="incoming/runway-refs/look-01/3-closing-time-cap-hi-vis.jpg" width="180" alt="Closing Time Cap"><br>`3-closing-time-cap-hi-vis.jpg` |
 
 **Step 1, start frame (image, 16:9):**
 
@@ -37,7 +37,7 @@ Save as `incoming/look-01.mp4`.
 
 | 1. 3AM Crew · Photocopy | 2. Late Shift Cargo · Photocopy | 3. Off Duty Cap · Photocopy |
 |---|---|---|
-| <img src="incoming/runway-refs/look-02/1-crewneck.jpg" width="180" alt="3AM Crew"><br>`1-crewneck.jpg` | <img src="incoming/runway-refs/look-02/2-cargo.jpg" width="180" alt="Late Shift Cargo"><br>`2-cargo.jpg` | <img src="incoming/runway-refs/look-02/3-cap.jpg" width="180" alt="Off Duty Cap"><br>`3-cap.jpg` |
+| <img src="incoming/runway-refs/look-02/1-3am-crew-photocopy.jpg" width="180" alt="3AM Crew"><br>`1-3am-crew-photocopy.jpg` | <img src="incoming/runway-refs/look-02/2-late-shift-cargo-photocopy.jpg" width="180" alt="Late Shift Cargo"><br>`2-late-shift-cargo-photocopy.jpg` | <img src="incoming/runway-refs/look-02/3-off-duty-cap-photocopy.jpg" width="180" alt="Off Duty Cap"><br>`3-off-duty-cap-photocopy.jpg` |
 
 **Step 1, start frame (image, 16:9):**
 
@@ -59,7 +59,7 @@ Save as `incoming/look-02.mp4`.
 
 | 1. Overtime Hoodie · Night Bus Blue | 2. Back Exit Cargo · Night Bus Blue | 3. Off Duty Cap · Night Bus Blue |
 |---|---|---|
-| <img src="incoming/runway-refs/look-03/1-hoodie.jpg" width="180" alt="Overtime Hoodie"><br>`1-hoodie.jpg` | <img src="incoming/runway-refs/look-03/2-cargo.jpg" width="180" alt="Back Exit Cargo"><br>`2-cargo.jpg` | <img src="incoming/runway-refs/look-03/3-cap.jpg" width="180" alt="Off Duty Cap"><br>`3-cap.jpg` |
+| <img src="incoming/runway-refs/look-03/1-overtime-hoodie-night-bus-blue.jpg" width="180" alt="Overtime Hoodie"><br>`1-overtime-hoodie-night-bus-blue.jpg` | <img src="incoming/runway-refs/look-03/2-back-exit-cargo-night-bus-blue.jpg" width="180" alt="Back Exit Cargo"><br>`2-back-exit-cargo-night-bus-blue.jpg` | <img src="incoming/runway-refs/look-03/3-off-duty-cap-night-bus-blue.jpg" width="180" alt="Off Duty Cap"><br>`3-off-duty-cap-night-bus-blue.jpg` |
 
 **Step 1, start frame (image, 16:9):**
 
@@ -81,7 +81,7 @@ Save as `incoming/look-03.mp4`.
 
 | 1. Last Train Hoodie · Platform Grey | 2. Back Exit Cargo · Concrete | 3. Night Cap · Ash |
 |---|---|---|
-| <img src="incoming/runway-refs/look-04/1-hoodie.jpg" width="180" alt="Last Train Hoodie"><br>`1-hoodie.jpg` | <img src="incoming/runway-refs/look-04/2-cargo.jpg" width="180" alt="Back Exit Cargo"><br>`2-cargo.jpg` | <img src="incoming/runway-refs/look-04/3-cap.jpg" width="180" alt="Night Cap"><br>`3-cap.jpg` |
+| <img src="incoming/runway-refs/look-04/1-last-train-hoodie-platform-grey.jpg" width="180" alt="Last Train Hoodie"><br>`1-last-train-hoodie-platform-grey.jpg` | <img src="incoming/runway-refs/look-04/2-back-exit-cargo-concrete.jpg" width="180" alt="Back Exit Cargo"><br>`2-back-exit-cargo-concrete.jpg` | <img src="incoming/runway-refs/look-04/3-night-cap-ash.jpg" width="180" alt="Night Cap"><br>`3-night-cap-ash.jpg` |
 
 **Step 1, start frame (image, 16:9):**
 
