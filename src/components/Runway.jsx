@@ -30,7 +30,15 @@ function hotspotAt(keys, f) {
   return { x: l('x'), y: l('y'), w: l('w'), h: l('h') }
 }
 
-const AI_LABEL = runway.placeholder ? 'Placeholder frames · AI runway footage pending' : 'AI-generated runway footage'
+// A look is real footage once runway:import sets its own `placeholder: false`.
+const isReal = (look) => look.placeholder === false
+const REAL_LOOKS = LOOKS.filter(isReal).length
+const AI_LABEL =
+  REAL_LOOKS === 0
+    ? 'Placeholder frames · AI runway footage pending'
+    : REAL_LOOKS === LOOKS.length
+      ? 'AI-generated runway footage'
+      : 'AI-generated runway footage · some looks still placeholders'
 
 export default function Runway() {
   const [reduced] = useState(prefersReducedMotion)
@@ -286,7 +294,7 @@ function RunwayStatic({ onQuick }) {
           <li key={look.id} className="runway-static__look">
             <img
               src={frameUrl(look, Math.round((look.frames - 1) * 0.55))}
-              alt={`Look ${li + 1}, ${look.name}: ${runway.placeholder ? 'placeholder silhouette' : 'model'} wearing ${look.hotspots
+              alt={`Look ${li + 1}, ${look.name}: ${isReal(look) ? 'AI-generated mannequin' : 'placeholder silhouette'} wearing ${look.hotspots
                 .map((h) => getProductById(h.productId).name)
                 .join(', ')}`}
               loading="lazy"

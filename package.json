@@ -11,7 +11,9 @@
     "lint": "eslint .",
     "runway:placeholders": "node scripts/make-placeholder-runway.mjs",
     "photos:prompts": "node scripts/make-prompts.mjs",
-    "photos:import": "node scripts/import-photos.mjs"
+    "photos:import": "node scripts/import-photos.mjs",
+    "runway:prompts": "node scripts/make-runway-prompts.mjs",
+    "runway:import": "node scripts/import-runway.mjs"
   },
   "dependencies": {
     "@fontsource/anton": "^5.3.0",

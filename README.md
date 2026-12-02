@@ -66,14 +66,15 @@ No environment variables, API keys or server code are needed.
 
 ## Swapping in the AI runway footage
 
-1. Generate one short walk-toward-camera clip per look (4 looks, see `LOOKS` in
-   `scripts/make-placeholder-runway.mjs` for which products each look wears).
-2. Extract frames, e.g. `ffmpeg -i look-01.mp4 -vf "fps=16,scale=1600:-2" -c:v libwebp -quality 78 public/runway/look-01/%04d.webp`
-3. In `src/data/runway.json` set `"placeholder": false`, and per look set `"ext": "webp"` and
-   `"frames"` to the frame count. Adjust the hotspot keyframes (normalised x/y/w/h per frame)
-   so the shop dots sit on each garment.
-4. Add the tool, date and prompts to a `CREDITS.md`. The on-page label switches from
-   "Placeholder frames" to "AI-generated runway footage" automatically.
+1. `npm run runway:prompts` writes `RUNWAY-PROMPTS.md` (a start-frame image prompt and a Veo walk
+   prompt per look, a faceless mannequin wearing that look's products) and copies each look's
+   product photos as JPG references into `incoming/runway-refs/look-0N/`.
+2. Save each walk clip as `incoming/look-0N.mp4` and run `npm run runway:import`. It cuts the clip
+   into 12 fps webp frames (`RUNWAY_FPS` to change), marks that look `placeholder: false`, stretches
+   its hotspot keyframes to the new length, adds a row to `CREDITS.md`, and saves a contact sheet
+   in `incoming/done/` for checking where the shop dots should sit.
+3. Adjust the hotspot keyframes in `src/data/runway.json` (normalised x/y/w/h per frame) against the
+   contact sheet. The on-page label follows how many looks are real footage.
 
 To regenerate the placeholders: `node scripts/make-placeholder-runway.mjs`.
 
