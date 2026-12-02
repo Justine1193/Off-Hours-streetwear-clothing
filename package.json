@@ -13,7 +13,8 @@
     "photos:prompts": "node scripts/make-prompts.mjs",
     "photos:import": "node scripts/import-photos.mjs",
     "runway:prompts": "node scripts/make-runway-prompts.mjs",
-    "runway:import": "node scripts/import-runway.mjs"
+    "runway:import": "node scripts/import-runway.mjs",
+    "runway:keys": "python scripts/key-runway-hotspots.py"
   },
   "dependencies": {
     "@fontsource/anton": "^5.3.0",

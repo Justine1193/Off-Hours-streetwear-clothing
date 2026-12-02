@@ -1,7 +1,7 @@
 // Writes RUNWAY-PROMPTS.md: for each runway look, a start-frame image prompt (Nano Banana Pro,
 // with the look's product photos attached) and a walk video prompt (Veo, frames-to-video).
 // Run: npm run runway:prompts
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
 
@@ -46,8 +46,9 @@ for (const look of runway.looks) {
   lines.push(`## ${look.id} · ${look.name}`, '')
   // copy the reference photos out as JPGs (Flow uploads may not take webp)
   const refDir = fileURLToPath(new URL(`incoming/runway-refs/${look.id}/`, root))
-  rmSync(refDir, { recursive: true, force: true }) // drop refs from older outfits
   mkdirSync(refDir, { recursive: true })
+  // drop reference JPGs from older outfits; leave anything else (like a saved video) alone
+  for (const f of readdirSync(refDir)) if (/^\d-.*\.jpg$/.test(f)) rmSync(refDir + f)
   lines.push(`**Attach, in order** (JPG copies in \`incoming/runway-refs/${look.id}/\`):`, '')
   const cells = []
   for (const [i, it] of items.entries()) {

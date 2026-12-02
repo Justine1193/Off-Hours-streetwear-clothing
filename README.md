@@ -73,8 +73,11 @@ No environment variables, API keys or server code are needed.
    into 12 fps webp frames (`RUNWAY_FPS` to change), marks that look `placeholder: false`, stretches
    its hotspot keyframes to the new length, adds a row to `CREDITS.md`, and saves a contact sheet
    in `incoming/done/` for checking where the shop dots should sit.
-3. Adjust the hotspot keyframes in `src/data/runway.json` (normalised x/y/w/h per frame) against the
-   contact sheet. The on-page label follows how many looks are real footage.
+3. `npm run runway:keys` (Python with Pillow + NumPy) finds the mannequin against the plain studio
+   background and re-keys the cap / top / bottom shop dots for every real look. Add
+   `-- --preview <folder>` to write frames with the boxes drawn. Fine-tune by hand in
+   `src/data/runway.json` (normalised x/y/w/h per frame) if needed. The on-page label follows how
+   many looks are real footage.
 
 To regenerate the placeholders: `node scripts/make-placeholder-runway.mjs`.
 

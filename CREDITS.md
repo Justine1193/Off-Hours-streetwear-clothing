@@ -75,6 +75,15 @@ Off Hours is a made-up brand. Every product photo listed here (64 images, 32 col
 Prompts for every image are in `PROMPTS.md` (generated from `scripts/designs.mjs`). An earlier
 Creative Claw test shot of the Night Shift Hoodie (Toner) was replaced by the Flow version.
 
+## Runway footage
+
+| Folder | Look | Tool / model | Date |
+|---|---|---|---|
+| `public/runway/look-01/` | Runway look-01 · Last call (95 frames, 12 fps) | Google Flow: Nano Banana Pro start frame, Veo walk | 2026-12-02 |
+| `public/runway/look-02/` | Runway look-02 · 3AM walk (95 frames, 12 fps) | Google Flow: Nano Banana Pro start frame, Veo walk | 2026-12-02 |
+| `public/runway/look-03/` | Runway look-03 · Night bus (95 frames, 12 fps) | Google Flow: Nano Banana Pro start frame, Veo walk | 2026-12-02 |
+| `public/runway/look-04/` | Runway look-04 · Last train (95 frames, 12 fps) | Google Flow: Nano Banana Pro start frame, Veo walk | 2026-12-02 |
+
 ## Still placeholders
 
 - Night Shift Hoodie · Photocopy (front and back): not generated yet, shows the drawn placeholder.
