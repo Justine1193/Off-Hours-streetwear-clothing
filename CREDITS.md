@@ -87,4 +87,3 @@ Creative Claw test shot of the Night Shift Hoodie (Toner) was replaced by the Fl
 ## Still placeholders
 
 - Night Shift Hoodie · Photocopy (front and back): not generated yet, shows the drawn placeholder.
-- Runway frames: code-generated placeholders, stamped "PLACEHOLDER".
