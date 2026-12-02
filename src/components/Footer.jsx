@@ -2,7 +2,7 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <p className="site-footer__demo">
-        <strong>Demo store.</strong> Nothing ships. Test payments only. Use card 4242 4242 4242 4242, any future date, any CVC.
+        <strong>Demo store.</strong> Showcase only: no payments, nothing ships.
       </p>
       <p>
         Off Hours is a made-up brand built as a portfolio project. Runway and product imagery is AI-generated

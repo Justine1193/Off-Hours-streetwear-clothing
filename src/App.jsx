@@ -6,7 +6,7 @@ import BagDrawer from './components/BagDrawer'
 import Home from './pages/Home'
 import Product from './pages/Product'
 import Success from './pages/Success'
-import Cancel from './pages/Cancel'
+import Checkout from './pages/Checkout'
 import NotFound from './pages/NotFound'
 
 function ScrollToTop() {
@@ -28,7 +28,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/product/:slug" element={<Product />} />
           <Route path="/success" element={<Success />} />
-          <Route path="/cancel" element={<Cancel />} />
+          <Route path="/checkout" element={<Checkout />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

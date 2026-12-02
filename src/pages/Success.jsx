@@ -1,26 +1,24 @@
-import { useEffect } from 'react'
-import { Link, useSearchParams } from 'react-router-dom'
-import { useBag } from '../store/bag'
+import { Link, useLocation } from 'react-router-dom'
+import { formatPrice } from '../lib/money'
 
 export default function Success() {
-  const [params] = useSearchParams()
-  const sessionId = params.get('session_id')
-  const clear = useBag((s) => s.clear)
-
-  // Only clear the bag when we really came back from Stripe.
-  useEffect(() => {
-    if (sessionId) clear()
-  }, [sessionId, clear])
+  const order = useLocation().state
 
   return (
     <section className="status-page">
-      <p className="status-page__kicker">Test payment</p>
-      <h1 className="status-page__title">{sessionId ? 'Paid (not really).' : 'Nothing to see here.'}</h1>
-      <p>
-        {sessionId
-          ? 'Stripe accepted the test payment. This is a demo store, so no money moved and nothing ships.'
-          : 'This page shows up after a test checkout.'}
-      </p>
+      <p className="status-page__kicker">Demo order</p>
+      <h1 className="status-page__title">{order ? 'Order placed (not really).' : 'Nothing to see here.'}</h1>
+      {order ? (
+        <>
+          <p>
+            Order <strong>{order.number}</strong> · {order.count} item{order.count === 1 ? '' : 's'} ·{' '}
+            {formatPrice(order.subtotal)}
+          </p>
+          <p>This is a showcase store. No money moved, no data was collected and nothing ships.</p>
+        </>
+      ) : (
+        <p>This page shows up after a demo checkout.</p>
+      )}
       <Link to="/" className="button">Back to Drop 01</Link>
     </section>
   )

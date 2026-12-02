@@ -22,7 +22,7 @@ export default function Header() {
         ))}
       </nav>
 
-      <span className="demo-badge" title="This is a portfolio demo. Nothing ships; payments are Stripe test mode.">
+      <span className="demo-badge" title="This is a portfolio showcase. No payments, nothing ships.">
         Demo store
       </span>
 

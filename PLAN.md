@@ -1,7 +1,8 @@
 # Off Hours — Drop 01 · Build Plan
 
 A **demo** streetwear store (hoodies, crewnecks, cargos, caps) for the Field Notebook portfolio.
-It replaces the "Vell Lookbook" sample. Nothing ships. Payments are Stripe **test mode** only.
+It replaces the "Vell Lookbook" sample. **Showcase only: no payments of any kind, nothing ships.**
+(Decided 2026-12-02: Stripe isn't available in the Philippines, and the store is for showing, not selling.)
 Runway imagery is **AI-generated** and labelled as such.
 
 ---
@@ -45,7 +46,8 @@ Shopify branding or any real brand, client or review.
   ├─ Chapter A1…B2      full-screen runway shot + giant title → halftone wipe → zine product grid
   └─ Footer             demo note, AI note, credits, link back to portfolio
 /product/:slug          Product page
-/success, /cancel       Stripe return pages
+/checkout               demo order review (no payment step)
+/success               demo order confirmation
 Bag drawer              global, slides in from right
 Bag pill                small floating pill (count + total) that follows down the page
 ```
@@ -58,19 +60,14 @@ Bag pill                small floating pill (count + total) that follows down th
 - **GSAP + ScrollTrigger**, **Lenis** driven from `gsap.ticker` (one render loop) — adapted from
   the portfolio's `smoothScroll.js`. All animation in `gsap.context()` with `ctx.revert()` cleanup.
 - **Zustand** cart store with `persist` middleware → `localStorage` (`offhours-bag-v1`).
-- **Stripe Checkout Session** created by one Vercel serverless function `api/checkout.js`.
-  - Server re-prices every line from `products.json` (client sends only `{ id, color, size, qty }`),
-    so the browser can't set its own prices.
-  - Uses `price_data` inline (no Stripe dashboard products needed).
-  - Refuses to run unless the key starts with `sk_test_` — a hard guard against live keys.
-  - Keys from env vars only: `STRIPE_SECRET_KEY`, `SITE_URL`. `.env.example` committed, `.env*` ignored.
-- Local dev: `vercel dev` runs Vite + `/api` together. Fallback if the user doesn't want the Vercel CLI:
-  a tiny Vite dev-server middleware that mounts the same `api/checkout.js` handler.
+- **No payment provider, no serverless functions, no keys.** Checkout is a front-end demo flow:
+  review order → "Place demo order" → confirmation with a made-up order number; the bag clears.
+  No card fields and no personal data are collected.
+- Static site: `npm run dev` locally, plain static deploy on Vercel.
 - **ESLint** (flat config, react-hooks plugin). `npm run lint` and `npm run build` must pass.
 
 ```
 off-hours/
-  api/checkout.js
   public/runway/look-01/0001.webp …     image sequences
   public/products/…                     product shots
   src/
@@ -81,7 +78,7 @@ off-hours/
                  BagDrawer, BagPill, QuickView, SizeGuide, Sticker, Tape, HalftoneWipe, Footer
     pages/  Home, Product, Success, Cancel
     styles/  tokens.css, zine.css (grain, halftone, sticker, tape utilities)
-  .env.example  .claude/launch.json  README.md  PLAN.md
+.claude/launch.json  README.md  PLAN.md
 ```
 
 ---
@@ -118,9 +115,9 @@ Product names/copy are invented and clearly part of a fictional brand.
 - `products.json`, Home with a plain grid (no zine styling yet).
 - Product page: image gallery (thumbs + swipe on mobile), colour swatches (swap gallery),
   size picker (sold-out sizes disabled), size-guide modal (cm/in toggle), **sticky add-to-bag** bar.
-- Bag drawer: line items, qty +/-, remove, subtotal, "Checkout (test)" button; focus trap, Esc to close.
-- `api/checkout.js` → Stripe Checkout Session → redirect → `/success` clears bag, `/cancel` keeps it.
-- **Check:** browse → add → checkout with `4242 4242 4242 4242` → success page.
+- Bag drawer: line items, qty +/-, remove, subtotal, "Checkout (demo)" button; focus trap, Esc to close.
+- `/checkout` demo review → "Place demo order" → `/success` with order number; bag clears.
+- **Check:** browse → add → demo checkout → confirmation.
 
 ### Step 2 — Zine look
 - Tokens, fonts, photocopy grain (SVG `feTurbulence` overlay, static, cheap), halftone utility
@@ -146,8 +143,8 @@ Product names/copy are invented and clearly part of a fictional brand.
 - `prefers-reduced-motion`: no Lenis, no pinning, runway becomes a static grid of four looks
   (one still each), wipes become instant cuts.
 - Loading states: intro countdown doubles as the preloader (first frames); skeletons for product images;
-  disabled/"redirecting…" state on checkout.
-- Deploy-ready: `vercel.json` SPA rewrite (excluding `/api`), env docs in README.
+
+- Deploy-ready: `vercel.json` SPA rewrite, README.
 - `npm run lint` + `npm run build` clean.
 
 ---
@@ -171,7 +168,7 @@ Product names/copy are invented and clearly part of a fictional brand.
 
 ## 7. Done when
 
-- Store runs locally end to end: browse → add to bag → Stripe test checkout succeeds with a test card.
+- Store runs locally end to end: browse → add to bag → demo checkout → confirmation.
 - Runway scroll works on desktop and mobile (both scroll directions).
 - `npm run lint` and `npm run build` pass.
 - You've reviewed it in the browser.
@@ -180,9 +177,4 @@ Product names/copy are invented and clearly part of a fictional brand.
 ## 8. Things I need from you
 
 1. OK on this plan (or changes).
-2. A Stripe **test** secret key (`sk_test_…`) in `E:\PROJECT\off-hours\.env.local` — you paste it
-   yourself; I never see or commit it. (Until then I can build and test everything except the
-   final redirect.)
-3. A go-ahead on the AI generation cost estimate when we reach Step 3.
-4. Whether `vercel dev` (needs the Vercel CLI) is fine for local runs, or you'd rather use the
-   plain Vite middleware fallback.
+2. A go-ahead on the AI generation cost estimate when we reach Step 3.

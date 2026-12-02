@@ -22,7 +22,7 @@ export default [
     },
   },
   {
-    files: ['api/**/*.js', '*.config.js', 'scripts/**/*.{js,mjs}'],
+    files: ['*.config.js', 'scripts/**/*.{js,mjs}'],
     languageOptions: { ecmaVersion: 'latest', sourceType: 'module', globals: globals.node },
     rules: { ...js.configs.recommended.rules },
   },

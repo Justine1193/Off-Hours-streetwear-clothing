@@ -1,11 +1,9 @@
-import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import Modal from './Modal'
 import GarmentArt from './GarmentArt'
 import { useBag, bagTotals, MAX_LINE_QTY } from '../store/bag'
 import { getProductById } from '../lib/catalog'
 import { formatPrice } from '../lib/money'
-import { startCheckout } from '../lib/checkout'
 
 export default function BagDrawer() {
   const lines = useBag((s) => s.lines)
@@ -14,18 +12,11 @@ export default function BagDrawer() {
   const setQty = useBag((s) => s.setQty)
   const remove = useBag((s) => s.remove)
   const { count, subtotal } = bagTotals(lines)
-  const [status, setStatus] = useState('idle') // idle | loading | error
-  const [error, setError] = useState('')
+  const navigate = useNavigate()
 
-  const onCheckout = async () => {
-    setStatus('loading')
-    setError('')
-    try {
-      await startCheckout(lines)
-    } catch (e) {
-      setError(e.message)
-      setStatus('error')
-    }
+  const onCheckout = () => {
+    close()
+    navigate('/checkout')
   }
 
   return (
@@ -97,20 +88,10 @@ export default function BagDrawer() {
               <span>Subtotal</span>
               <span>{formatPrice(subtotal)}</span>
             </div>
-            <p className="bag__note">Test mode: no real payment is taken and nothing ships. Card 4242 4242 4242 4242.</p>
-            <button
-              type="button"
-              className="button button--primary button--block"
-              onClick={onCheckout}
-              disabled={status === 'loading'}
-            >
-              {status === 'loading' ? 'Redirecting to Stripe…' : 'Checkout (test)'}
+            <p className="bag__note">Showcase store: there is no payment step and nothing ships.</p>
+            <button type="button" className="button button--primary button--block" onClick={onCheckout}>
+              Checkout (demo)
             </button>
-            {status === 'error' && (
-              <p className="bag__error" role="alert">
-                {error}
-              </p>
-            )}
           </div>
         )}
       </div>
