@@ -9,16 +9,16 @@ export const DESIGNS = {
   },
   // Style taken from a user reference (washed, cut-and-sew, cracked print); the sigil, figure and words are our own.
   'oh-a1-02': {
-    front: 'a small faded {ink} sigil centered on the chest just below the curved yoke seam: a thin four-pointed star made from two crossed clock hands with a small circle at the center; on the upper left sleeve, a grid of raised tonal puff-print dots, three across and five down, like station stops on a route map',
+    front: 'a small faded {ink} sigil centered on the chest just below the curved yoke seam: a thin sigil of two parallel rail lines crossed by three short sleepers, with a small diamond at the center; on the upper left sleeve, a grid of raised tonal puff-print dots, three across and five down, like station stops on a route map',
     back: 'a large faded, slightly cracked {ink} screen print centered on the back: a small illustrated lone figure in a long coat standing at the edge of an empty train platform, looking down the tracks; beside the figure, stacked lowercase serif words reading exactly "the" "last" "train" "already" "left", the word "last" much larger than the others; under it two lines of tiny fine-print text too small to read; the raised tonal dot grid continues on the left sleeve',
   },
   'oh-a1-03': {
-    front: 'a bold raised puff-print graphic in {ink}: two long tapered shapes like clock hands sweep up from each cuff along the sleeves and across the chest, their pointed tips meeting just below the collar on either side of the zip, symmetrical; smooth thick puff texture',
-    back: 'the {ink} puff-print clock-hand shapes continue from the sleeves over the shoulders, and a large {ink} puff-print circle outline sits centered on the upper back like a clock face, with the two hands meeting at its center pointing to 3:00; under the circle the words "LIGHTS OUT" in medium condensed capitals, {ink} puff print',
+    front: 'a bold raised puff-print graphic in {ink}: two wide curved crescent shapes sweep from each cuff up along the sleeves and across the chest, split by the zip, so that when zipped they form one large crescent moon across the chest; smooth thick puff texture with soft raised edges',
+    back: 'a large raised puff-print graphic centered on the upper back in {ink}: a rectangular light-switch plate with the switch flipped down, the small word "OFF" beside the switch; under it the words "LIGHTS OUT" in big condensed capitals; the crescent shapes continue from the sleeves over the shoulders',
   },
   'oh-a1-04': {
     front: 'a small tonal puff-print monogram on the left chest reading exactly "OT" in condensed capitals, {ink}',
-    back: 'a large raised puff-print back hit: the word "OVERTIME" in big condensed capitals arched over a simple stopwatch outline, {ink}; under the stopwatch the text "+4 HRS" in {accent}',
+    back: 'a large raised puff-print back hit: the word "OVERTIME" in big condensed capitals arched over a simple steaming takeaway coffee cup outline, {ink}; under the cup the text "+4 HRS" in {accent}',
   },
   'oh-a2-01': {
     front: 'a small chest print shaped like a stamped time card: a thin {ink} rectangle with the text "GRAVEYARD SHIFT" inside in condensed capitals',
@@ -38,7 +38,7 @@ export const DESIGNS = {
   },
   'oh-b1-01': {
     front: 'the words "CLOCK-OUT" printed vertically down the outer left thigh in tall condensed capitals, {ink}; a small {accent} woven tab on the right cargo pocket flap',
-    back: 'a small embroidered clock icon on the right back pocket, {ink} thread; bungee toggles at the hems',
+    back: 'a small embroidered house key on the right back pocket, {ink} thread; bungee toggles at the hems',
   },
   'oh-b1-02': {
     front: 'contrast tape running down both side seams, the tape printed with the repeating text "LATE SHIFT" in small condensed capitals, {ink} tape with {accent} lettering',
@@ -61,11 +61,11 @@ export const DESIGNS = {
     back: 'the back of the cap: tonal eyelets and a strap embroidered with the text "OFF HOURS" in small capitals, {ink} thread',
   },
   'oh-b2-03': {
-    front: 'a reflective silver front panel with a small printed clock-hand mark pointing to 3:00 in {ink}',
+    front: 'a reflective silver front panel with a small printed light-bulb outline, switched off, in {ink}',
     back: 'the back of the cap with a bungee cord closure and a small print reading exactly "LIGHTS OUT" in condensed capitals, {ink}',
   },
   'oh-b2-04': {
-    front: 'a small embroidered crescent moon on the front, {ink} thread',
+    front: 'a small embroidered closed eye with three lashes on the front, {ink} thread',
     back: 'the left side of the cap with small embroidery reading exactly "NIGHT CAP" in capitals, {ink} thread, and a brass buckle strap at the back',
   },
 }
