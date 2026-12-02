@@ -62,7 +62,7 @@ export const DESIGNS = {
   },
   'oh-b2-03': {
     front: 'a reflective silver front panel with a small printed light-bulb outline, switched off, in {ink}',
-    back: 'the back of the cap with a bungee cord closure and a small print reading exactly "LIGHTS OUT" in condensed capitals, {ink}',
+    back: 'an elastic cord size adjuster with a small plastic toggle at the back opening, and just above it a small print reading exactly "LIGHTS OUT" in condensed capitals, {ink}',
   },
   'oh-b2-04': {
     front: 'a small embroidered closed eye with three lashes on the front, {ink} thread',

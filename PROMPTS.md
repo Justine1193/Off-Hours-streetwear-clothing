@@ -343,7 +343,7 @@ Ecommerce product photograph for a streetwear web store. A six-panel baseball ca
 **Toner · back** → `closing-time-cap--toner--back.png`
 
 ```
-Ecommerce product photograph for a streetwear web store. A six-panel baseball cap with a curved brim, in near-black (#161616), view from the back, resting on its brim, centered with even margins and empty backdrop above and below. Design: the back of the cap with a metal slide buckle strap and a small embroidered "OFF HOURS" in cream off-white (#E4E1D8) thread above the opening. Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm paper-grey backdrop (#E4E1D8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
+Ecommerce product photograph for a streetwear web store. A six-panel baseball cap with a curved brim, in near-black (#161616), seen from directly behind, sitting upright, centered with even margins and empty backdrop above and below. Design: the back of the cap with a metal slide buckle strap and a small embroidered "OFF HOURS" in cream off-white (#E4E1D8) thread above the opening. Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm paper-grey backdrop (#E4E1D8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
 ```
 
 **Hi-Vis · front** → `closing-time-cap--hi-vis--front.png`
@@ -355,7 +355,7 @@ Ecommerce product photograph for a streetwear web store. A six-panel baseball ca
 **Hi-Vis · back** → `closing-time-cap--hi-vis--back.png`
 
 ```
-Ecommerce product photograph for a streetwear web store. A six-panel baseball cap with a curved brim, in bright hi-vis orange (#FF5A1F), view from the back, resting on its brim, centered with even margins and empty backdrop above and below. Design: the back of the cap with a metal slide buckle strap and a small embroidered "OFF HOURS" in near-black (#161616) thread above the opening. Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm paper-grey backdrop (#E4E1D8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
+Ecommerce product photograph for a streetwear web store. A six-panel baseball cap with a curved brim, in bright hi-vis orange (#FF5A1F), seen from directly behind, sitting upright, centered with even margins and empty backdrop above and below. Design: the back of the cap with a metal slide buckle strap and a small embroidered "OFF HOURS" in near-black (#161616) thread above the opening. Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm paper-grey backdrop (#E4E1D8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
 ```
 
 ## B2 · Off Duty Cap
@@ -369,7 +369,7 @@ Ecommerce product photograph for a streetwear web store. A six-panel baseball ca
 **Photocopy · back** → `off-duty-cap--photocopy--back.png`
 
 ```
-Ecommerce product photograph for a streetwear web store. A six-panel baseball cap with a curved brim, in warm off-white (#E4E1D8), view from the back, resting on its brim, centered with even margins and empty backdrop above and below. Design: the back of the cap: tonal eyelets and a strap embroidered with the text "OFF HOURS" in small capitals, near-black (#161616) thread. Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm stone-grey backdrop (#C9C4B8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
+Ecommerce product photograph for a streetwear web store. A six-panel baseball cap with a curved brim, in warm off-white (#E4E1D8), seen from directly behind, sitting upright, centered with even margins and empty backdrop above and below. Design: the back of the cap: tonal eyelets and a strap embroidered with the text "OFF HOURS" in small capitals, near-black (#161616) thread. Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm stone-grey backdrop (#C9C4B8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
 ```
 
 **Night Bus Blue · front** → `off-duty-cap--night-bus-blue--front.png`
@@ -381,7 +381,7 @@ Ecommerce product photograph for a streetwear web store. A six-panel baseball ca
 **Night Bus Blue · back** → `off-duty-cap--night-bus-blue--back.png`
 
 ```
-Ecommerce product photograph for a streetwear web store. A six-panel baseball cap with a curved brim, in deep navy blue (#26324A), view from the back, resting on its brim, centered with even margins and empty backdrop above and below. Design: the back of the cap: tonal eyelets and a strap embroidered with the text "OFF HOURS" in small capitals, cream off-white (#E4E1D8) thread. Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm paper-grey backdrop (#E4E1D8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
+Ecommerce product photograph for a streetwear web store. A six-panel baseball cap with a curved brim, in deep navy blue (#26324A), seen from directly behind, sitting upright, centered with even margins and empty backdrop above and below. Design: the back of the cap: tonal eyelets and a strap embroidered with the text "OFF HOURS" in small capitals, cream off-white (#E4E1D8) thread. Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm paper-grey backdrop (#E4E1D8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
 ```
 
 ## B2 · Lights Out Five-Panel
@@ -395,7 +395,7 @@ Ecommerce product photograph for a streetwear web store. A five-panel cap with a
 **Toner · back** → `lights-out-five-panel--toner--back.png`
 
 ```
-Ecommerce product photograph for a streetwear web store. A five-panel cap with a flat brim, in near-black (#161616), view from the back, resting on its brim, centered with even margins and empty backdrop above and below. Design: the back of the cap with a bungee cord closure and a small print reading exactly "LIGHTS OUT" in condensed capitals, cream off-white (#E4E1D8). Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm paper-grey backdrop (#E4E1D8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
+Ecommerce product photograph for a streetwear web store. A five-panel cap with a flat brim, in near-black (#161616), seen from directly behind, sitting upright, centered with even margins and empty backdrop above and below. Design: an elastic cord size adjuster with a small plastic toggle at the back opening, and just above it a small print reading exactly "LIGHTS OUT" in condensed capitals, cream off-white (#E4E1D8). Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm paper-grey backdrop (#E4E1D8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
 ```
 
 **Sticker Yellow · front** → `lights-out-five-panel--sticker-yellow--front.png`
@@ -407,7 +407,7 @@ Ecommerce product photograph for a streetwear web store. A five-panel cap with a
 **Sticker Yellow · back** → `lights-out-five-panel--sticker-yellow--back.png`
 
 ```
-Ecommerce product photograph for a streetwear web store. A five-panel cap with a flat brim, in bright sticker yellow (#F4E04D), view from the back, resting on its brim, centered with even margins and empty backdrop above and below. Design: the back of the cap with a bungee cord closure and a small print reading exactly "LIGHTS OUT" in condensed capitals, near-black (#161616). Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm paper-grey backdrop (#E4E1D8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
+Ecommerce product photograph for a streetwear web store. A five-panel cap with a flat brim, in bright sticker yellow (#F4E04D), seen from directly behind, sitting upright, centered with even margins and empty backdrop above and below. Design: an elastic cord size adjuster with a small plastic toggle at the back opening, and just above it a small print reading exactly "LIGHTS OUT" in condensed capitals, near-black (#161616). Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm paper-grey backdrop (#E4E1D8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
 ```
 
 ## B2 · Night Cap
@@ -421,7 +421,7 @@ Ecommerce product photograph for a streetwear web store. A six-panel baseball ca
 **Ash · back** → `night-cap--ash--back.png`
 
 ```
-Ecommerce product photograph for a streetwear web store. A six-panel baseball cap with a curved brim, in pale ash grey (#B9B7B0), view from the back, resting on its brim, centered with even margins and empty backdrop above and below. Design: the left side of the cap with small embroidery reading exactly "NIGHT CAP" in capitals, near-black (#161616) thread, and a brass buckle strap at the back. Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm stone-grey backdrop (#C9C4B8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
+Ecommerce product photograph for a streetwear web store. A six-panel baseball cap with a curved brim, in pale ash grey (#B9B7B0), seen from directly behind, sitting upright, centered with even margins and empty backdrop above and below. Design: the left side of the cap with small embroidery reading exactly "NIGHT CAP" in capitals, near-black (#161616) thread, and a brass buckle strap at the back. Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm stone-grey backdrop (#C9C4B8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
 ```
 
 **Toner · front** → `night-cap--toner--front.png`
@@ -433,5 +433,5 @@ Ecommerce product photograph for a streetwear web store. A six-panel baseball ca
 **Toner · back** → `night-cap--toner--back.png`
 
 ```
-Ecommerce product photograph for a streetwear web store. A six-panel baseball cap with a curved brim, in near-black (#161616), view from the back, resting on its brim, centered with even margins and empty backdrop above and below. Design: the left side of the cap with small embroidery reading exactly "NIGHT CAP" in capitals, cream off-white (#E4E1D8) thread, and a brass buckle strap at the back. Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm paper-grey backdrop (#E4E1D8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
+Ecommerce product photograph for a streetwear web store. A six-panel baseball cap with a curved brim, in near-black (#161616), seen from directly behind, sitting upright, centered with even margins and empty backdrop above and below. Design: the left side of the cap with small embroidery reading exactly "NIGHT CAP" in capitals, cream off-white (#E4E1D8) thread, and a brass buckle strap at the back. Clean, crisp printed text spelled exactly as quoted; no other text, logos or labels anywhere. Seamless warm paper-grey backdrop (#E4E1D8), soft diffused overhead studio light, gentle shadow, true-to-life colour, crisp fabric texture.
 ```

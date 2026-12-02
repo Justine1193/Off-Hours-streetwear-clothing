@@ -48,7 +48,7 @@ const GARMENT = {
 
 const VIEW = {
   front: (k) => (k === 'cap' ? 'three-quarter front view, resting on its back' : 'laid flat and neatly shaped, front view'),
-  back: (k) => (k === 'cap' ? 'view from the back, resting on its brim' : 'laid flat and neatly shaped, back view'),
+  back: (k) => (k === 'cap' ? 'seen from directly behind, sitting upright' : 'laid flat and neatly shaped, back view'),
 }
 
 function prompt(p, c, view) {
