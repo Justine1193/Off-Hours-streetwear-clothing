@@ -193,18 +193,6 @@ p {
   color: var(--muted);
 }
 
-.demo-badge {
-  padding: 0.15rem 0.5rem;
-  background: var(--sticker);
-  border: 1.5px solid var(--toner);
-  font-size: 0.7rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  transform: rotate(-3deg);
-  white-space: nowrap;
-}
-
 .bag-button {
   display: inline-flex;
   align-items: center;
@@ -230,7 +218,7 @@ p {
   .tracklist-nav {
     display: none;
   }
-  .demo-badge {
+  .bag-button {
     margin-left: auto;
   }
 }

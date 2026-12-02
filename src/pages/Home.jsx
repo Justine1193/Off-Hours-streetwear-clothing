@@ -4,7 +4,7 @@ import ProductCard from '../components/ProductCard'
 import ChapterOpener from '../components/ChapterOpener'
 import Runway from '../components/Runway'
 import Countdown from '../components/Countdown'
-import { Sticker, Tape, LabelStrip, Scribble } from '../components/zine/Zine'
+import { Tape, LabelStrip, Scribble } from '../components/zine/Zine'
 import { chapters, productsByChapter } from '../lib/catalog'
 import { ScrollTrigger, gsap } from '../lib/gsap'
 import { scrollToId } from '../lib/smoothScroll'
@@ -76,10 +76,6 @@ export default function Home() {
           Clothes for after close. Heavy fleece, wide cargos, caps for the walk home.
         </p>
 
-        <Sticker tone="yellow" shape="round" rotate={8} className="intro__sticker">
-          Demo store
-          <small>No payments · nothing ships</small>
-        </Sticker>
         <Tape className="intro__tape" rotate={-12} />
       </section>
 
@@ -126,7 +122,7 @@ export default function Home() {
         const items = productsByChapter(c.code)
         return (
           <section key={c.code} id={c.code} className="chapter" aria-labelledby={`${c.code}-title`}>
-            <ChapterOpener chapter={c} index={i} total={chapters.length} product={items[0]} />
+            <ChapterOpener chapter={c} index={i} total={chapters.length} products={items} />
             <div className="zine-grid">
               {items.map((p, j) => (
                 <ProductCard key={p.id} product={p} index={j} />

@@ -2,20 +2,18 @@ import { useEffect, useRef, useState } from 'react'
 import { gsap, prefersReducedMotion } from '../lib/gsap'
 import { setScrollLocked } from '../lib/smoothScroll'
 
-const SEEN_KEY = 'offhours-intro-seen'
+// Plays on every full page load (refresh included), but not again when navigating back to the
+// home page inside the app, and not when arriving on a track link like /#A2.
+let playedThisLoad = false
 
 const shouldPlay = () => {
   if (typeof window === 'undefined' || prefersReducedMotion() || window.location.hash) return false
-  try {
-    return !sessionStorage.getItem(SEEN_KEY)
-  } catch {
-    return false
-  }
+  return !playedThisLoad
 }
 
 /**
  * Countdown-style opener: 03 · 02 · 01 · DROP, then the paper shows through a
- * halftone wipe. Plays once per browser session, skippable, never with reduced motion.
+ * halftone wipe. Plays on every page load, skippable, never with reduced motion.
  */
 export default function Countdown() {
   const [playing, setPlaying] = useState(shouldPlay)
@@ -27,14 +25,8 @@ export default function Countdown() {
     const root = rootRef.current
     setScrollLocked(true)
 
-    const finish = () => {
-      try {
-        sessionStorage.setItem(SEEN_KEY, '1')
-      } catch {
-        /* private mode */
-      }
-      setPlaying(false)
-    }
+    playedThisLoad = true
+    const finish = () => setPlaying(false)
 
     const ctx = gsap.context(() => {
       const nums = gsap.utils.toArray('.countdown__num')

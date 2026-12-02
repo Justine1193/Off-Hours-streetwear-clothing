@@ -44,9 +44,6 @@ export default function Header() {
         ))}
       </nav>
 
-      <span className="demo-badge" title="This is a portfolio showcase. No payments, nothing ships.">
-        Demo store
-      </span>
 
       <button
         type="button"

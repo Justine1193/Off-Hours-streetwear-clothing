@@ -1,0 +1,92 @@
+{
+  "oh-a1-01": {
+    "src": "/products/cutouts/oh-a1-01.webp",
+    "color": "Hi-Vis",
+    "w": 645,
+    "h": 746
+  },
+  "oh-a1-02": {
+    "src": "/products/cutouts/oh-a1-02.webp",
+    "color": "Platform Grey",
+    "w": 720,
+    "h": 849
+  },
+  "oh-a1-03": {
+    "src": "/products/cutouts/oh-a1-03.webp",
+    "color": "Sticker Yellow",
+    "w": 701,
+    "h": 814
+  },
+  "oh-a1-04": {
+    "src": "/products/cutouts/oh-a1-04.webp",
+    "color": "Night Bus Blue",
+    "w": 665,
+    "h": 741
+  },
+  "oh-a2-01": {
+    "src": "/products/cutouts/oh-a2-01.webp",
+    "color": "Toner",
+    "w": 719,
+    "h": 677
+  },
+  "oh-a2-02": {
+    "src": "/products/cutouts/oh-a2-02.webp",
+    "color": "Hi-Vis",
+    "w": 730,
+    "h": 640
+  },
+  "oh-a2-03": {
+    "src": "/products/cutouts/oh-a2-03.webp",
+    "color": "Night Bus Blue",
+    "w": 705,
+    "h": 663
+  },
+  "oh-a2-04": {
+    "src": "/products/cutouts/oh-a2-04.webp",
+    "color": "Sticker Yellow",
+    "w": 706,
+    "h": 665
+  },
+  "oh-b1-01": {
+    "src": "/products/cutouts/oh-b1-01.webp",
+    "color": "Concrete",
+    "w": 532,
+    "h": 955
+  },
+  "oh-b1-02": {
+    "src": "/products/cutouts/oh-b1-02.webp",
+    "color": "Concrete",
+    "w": 517,
+    "h": 881
+  },
+  "oh-b1-03": {
+    "src": "/products/cutouts/oh-b1-03.webp",
+    "color": "Hi-Vis",
+    "w": 554,
+    "h": 879
+  },
+  "oh-b1-04": {
+    "src": "/products/cutouts/oh-b1-04.webp",
+    "color": "Concrete",
+    "w": 496,
+    "h": 938
+  },
+  "oh-b2-01": {
+    "src": "/products/cutouts/oh-b2-01.webp",
+    "color": "Hi-Vis",
+    "w": 707,
+    "h": 492
+  },
+  "oh-b2-02": {
+    "src": "/products/cutouts/oh-b2-02.webp",
+    "color": "Night Bus Blue",
+    "w": 598,
+    "h": 451
+  },
+  "oh-b2-03": {
+    "src": "/products/cutouts/oh-b2-03.webp",
+    "color": "Sticker Yellow",
+    "w": 578,
+    "h": 419
+  }
+}

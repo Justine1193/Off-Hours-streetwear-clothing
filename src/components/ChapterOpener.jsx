@@ -1,14 +1,13 @@
 import { useEffect, useRef } from 'react'
-import GarmentArt from './GarmentArt'
+import CUTOUTS from '../data/cutouts.json'
 import { Sticker, LabelStrip } from './zine/Zine'
 import { gsap, prefersReducedMotion } from '../lib/gsap'
 
 /**
- * Full-screen chapter opener: runway shot + giant condensed title, closed by a
- * halftone wipe (paper dots grow with scroll until they cover the shot).
- * Until the AI runway stills exist, the "shot" is a labelled halftone placeholder.
+ * Full-screen chapter opener: the track's garments (AI product photos cut out of their
+ * backdrop by scripts/make-cutouts.py) + giant condensed title, closed by a halftone wipe.
  */
-export default function ChapterOpener({ chapter, index, total, product }) {
+export default function ChapterOpener({ chapter, index, total, products }) {
   const ref = useRef(null)
 
   useEffect(() => {
@@ -25,6 +24,14 @@ export default function ChapterOpener({ chapter, index, total, product }) {
           scrollTrigger: { trigger: el, start: 'bottom 95%', end: 'bottom 25%', scrub: 0.2 },
         },
       )
+      // Garments rise in at slightly different speeds as the opener scrolls by.
+      gsap.utils.toArray('.chapter-open__item').forEach((item, i) => {
+        gsap.fromTo(
+          item,
+          { yPercent: 10 + i * 6 },
+          { yPercent: -6 - i * 3, ease: 'none', scrollTrigger: { trigger: el, start: 'top bottom', end: 'bottom top', scrub: 0.3 } },
+        )
+      })
       // Title drifts up a touch slower than the page.
       gsap.fromTo(
         '.chapter-open__title',
@@ -35,12 +42,18 @@ export default function ChapterOpener({ chapter, index, total, product }) {
     return () => ctx.revert()
   }, [])
 
-  const color = product.colors[0]
+  const shots = products.filter((p) => CUTOUTS[p.id])
 
   return (
     <div ref={ref} className="chapter-open">
       <div className="chapter-open__shot" aria-hidden="true">
-        <GarmentArt productId={product.id} kind={product.kind} color={color} bare className="chapter-open__art" />
+        <ul className={`chapter-open__lineup chapter-open__lineup--${products[0].kind}`}>
+          {shots.map((p, i) => (
+            <li key={p.id} className="chapter-open__item" style={{ '--tilt': `${[-4, 3, -2, 5][i % 4]}deg` }}>
+              <img src={CUTOUTS[p.id].src} alt="" width={CUTOUTS[p.id].w} height={CUTOUTS[p.id].h} loading="lazy" decoding="async" />
+            </li>
+          ))}
+        </ul>
       </div>
 
       <div className="chapter-open__top">
@@ -48,7 +61,7 @@ export default function ChapterOpener({ chapter, index, total, product }) {
           Side {chapter.side} · Track {index + 1}/{total}
         </LabelStrip>
         <Sticker tone="paper" rotate={3} className="chapter-open__ai">
-          Placeholder · AI runway shot pending
+          AI-generated product shots
         </Sticker>
       </div>
 
