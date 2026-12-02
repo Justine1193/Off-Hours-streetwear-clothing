@@ -1,0 +1,34 @@
+{
+  "tops": {
+    "title": "Hoodies & crews",
+    "note": "Garment measurements, laid flat. Chest is pit to pit, doubled.",
+    "columns": ["Size", "Chest", "Length", "Sleeve"],
+    "rowsCm": [
+      ["XS", 112, 66, 58],
+      ["S", 118, 68, 60],
+      ["M", 124, 70, 62],
+      ["L", 130, 72, 64],
+      ["XL", 136, 74, 66],
+      ["XXL", 142, 76, 67]
+    ]
+  },
+  "bottoms": {
+    "title": "Cargos",
+    "note": "Garment measurements, laid flat. Waist is measured doubled.",
+    "columns": ["Size", "Waist", "Inseam", "Leg opening"],
+    "rowsCm": [
+      ["28", 74, 78, 50],
+      ["30", 79, 79, 51],
+      ["32", 84, 80, 52],
+      ["34", 89, 81, 53],
+      ["36", 94, 82, 54],
+      ["38", 99, 82, 55]
+    ]
+  },
+  "caps": {
+    "title": "Caps",
+    "note": "One size, adjustable at the back.",
+    "columns": ["Size", "Head circumference", "Brim"],
+    "rowsCm": [["One size", "55–61", 7]]
+  }
+}

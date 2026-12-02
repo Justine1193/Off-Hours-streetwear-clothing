@@ -1,0 +1,25 @@
+:root {
+  --paper: #edebe4;
+  --paper-2: #e2dfd6;
+  --toner: #111111;
+  --toner-2: #2a2a28;
+  --muted: #5d5b55;
+  --accent: #ff5a1f; /* safety orange */
+  --sticker: #f4e04d;
+  --danger: #c4250f;
+
+  --font-display: 'Anton', 'Arial Narrow', Impact, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, 'Courier New', monospace;
+
+  --step--1: clamp(0.78rem, 0.75rem + 0.15vw, 0.86rem);
+  --step-0: clamp(0.9rem, 0.86rem + 0.2vw, 1rem);
+  --step-1: clamp(1.1rem, 1rem + 0.5vw, 1.35rem);
+  --step-2: clamp(1.5rem, 1.2rem + 1.4vw, 2.3rem);
+  --step-3: clamp(2.4rem, 1.6rem + 4vw, 5rem);
+  --step-display: clamp(4rem, 1rem + 15vw, 15rem);
+
+  --gutter: clamp(1rem, 0.6rem + 2vw, 2.5rem);
+  --header-h: 3.5rem;
+  --radius: 2px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
