@@ -1,4 +1,5 @@
 import { isLight } from '../lib/catalog'
+import PHOTOS from '../data/productPhotos.json'
 
 /**
  * Code-drawn placeholder garment, used until the AI-generated product shots exist.
@@ -49,7 +50,25 @@ const VIEW_TRANSFORM = {
   detail: 'translate(-200 -260) scale(2)',
 }
 
-export default function GarmentArt({ kind, color, view = 'front', label = true, bare = false, className = '' }) {
+export default function GarmentArt({ productId, kind, color, view = 'front', label = true, bare = false, className = '' }) {
+  // AI product shot (front only). The detail view is a close crop of it; back stays a placeholder.
+  const photo = productId && !bare && view !== 'back' ? PHOTOS[`${productId}:${color.name}`] : null
+  if (photo) {
+    return (
+      <span className={`garment-photo garment-photo--${view} ${className}`}>
+        <img
+          src={photo}
+          alt={`AI-generated product photo of the ${color.name} ${kind}, ${view} view`}
+          width="1200"
+          height="1490"
+          loading="lazy"
+          decoding="async"
+        />
+        {label && <span className="garment-photo__ai">AI-generated</span>}
+      </span>
+    )
+  }
+
   const light = isLight(color.hex)
   const ink = light ? '#111' : '#EDEBE4'
   return (

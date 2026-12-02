@@ -22,7 +22,7 @@ export default function ProductCard({ product, index = 0 }) {
       <Link to={`/product/${product.slug}`} className="product-card__link">
         <div className="product-card__media">
           <Tape rotate={rotate} className="product-card__tape" style={pos} />
-          <GarmentArt kind={product.kind} color={color} />
+          <GarmentArt productId={product.id} kind={product.kind} color={color} />
           <PriceTag className="product-card__price">{formatPrice(product.price)}</PriceTag>
         </div>
         <div className="product-card__meta">

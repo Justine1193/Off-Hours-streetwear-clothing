@@ -46,7 +46,7 @@ export default function BagDrawer() {
               return (
                 <li key={l.key} className="bag-line">
                   <Link to={`/product/${p.slug}`} onClick={close} className="bag-line__media" tabIndex={-1} aria-hidden="true">
-                    <GarmentArt kind={p.kind} color={color} label={false} />
+                    <GarmentArt productId={p.id} kind={p.kind} color={color} label={false} />
                   </Link>
                   <div className="bag-line__info">
                     <Link to={`/product/${p.slug}`} onClick={close} className="bag-line__name">

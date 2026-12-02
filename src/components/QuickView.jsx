@@ -54,7 +54,7 @@ function QuickViewBody({ product, startColor, onClose }) {
       </div>
       <div className="quick-view__body">
         <div className="quick-view__media">
-          <GarmentArt kind={product.kind} color={color} />
+          <GarmentArt productId={product.id} kind={product.kind} color={color} />
         </div>
         <div>
           <h2 className="quick-view__name">{product.name}</h2>

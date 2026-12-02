@@ -40,7 +40,7 @@ export default function ChapterOpener({ chapter, index, total, product }) {
   return (
     <div ref={ref} className="chapter-open">
       <div className="chapter-open__shot" aria-hidden="true">
-        <GarmentArt kind={product.kind} color={color} bare className="chapter-open__art" />
+        <GarmentArt productId={product.id} kind={product.kind} color={color} bare className="chapter-open__art" />
       </div>
 
       <div className="chapter-open__top">

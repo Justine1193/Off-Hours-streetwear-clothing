@@ -53,7 +53,7 @@ function ProductView({ product }) {
           <div className="gallery__main" aria-live="polite">
             <Tape className="gallery__tape--a" rotate={-7} />
             <Tape className="gallery__tape--b" rotate={6} />
-            <GarmentArt kind={product.kind} color={color} view={VIEWS[view]} />
+            <GarmentArt productId={product.id} kind={product.kind} color={color} view={VIEWS[view]} />
           </div>
           <div className="gallery__thumbs" role="group" aria-label="Product images">
             {VIEWS.map((v, i) => (
@@ -65,7 +65,7 @@ function ProductView({ product }) {
                 aria-label={`Show ${v} view`}
                 onClick={() => setView(i)}
               >
-                <GarmentArt kind={product.kind} color={color} view={v} label={false} />
+                <GarmentArt productId={product.id} kind={product.kind} color={color} view={v} label={false} />
               </button>
             ))}
           </div>

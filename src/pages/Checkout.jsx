@@ -52,7 +52,7 @@ export default function Checkout() {
           return (
             <li key={l.key} className="checkout-line">
               <div className="checkout-line__media">
-                <GarmentArt kind={p.kind} color={color} label={false} />
+                <GarmentArt productId={p.id} kind={p.kind} color={color} label={false} />
               </div>
               <div>
                 <p className="checkout-line__name">{p.name}</p>

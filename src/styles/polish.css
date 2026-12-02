@@ -65,3 +65,39 @@
   letter-spacing: 0.15em;
   color: #8f8d86;
 }
+
+/* =====================================================================
+   AI product photos (replace the drawn placeholder where one exists)
+   ===================================================================== */
+.garment-photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #e4e1d8;
+}
+.garment-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* detail view: a close crop of the pocket and hem */
+.garment-photo--detail img {
+  transform: scale(2.1);
+  transform-origin: 50% 82%;
+}
+.garment-photo__ai {
+  position: absolute;
+  left: 0.6rem;
+  bottom: 0.6rem;
+  padding: 0.15rem 0.45rem;
+  background: var(--toner);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}

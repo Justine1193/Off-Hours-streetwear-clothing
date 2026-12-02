@@ -12,7 +12,17 @@ presented as a zine-style "drop", with a scroll-driven runway where each look wa
 - **Runway imagery:** the runway is built to show **AI-generated** walk footage, labelled as such
   on the site. Right now it uses **code-generated placeholder frames**, each stamped
   "PLACEHOLDER — AI RUNWAY FOOTAGE PENDING", and the page says so too.
-- **Product images:** also code-drawn placeholders, stamped "PLACEHOLDER".
+- **Product images:** being replaced one colourway at a time with **AI-generated** product photos
+  (Creative Claw), each tagged "AI-generated" on the site and listed in `CREDITS.md`. The rest are
+  still code-drawn placeholders, stamped "PLACEHOLDER".
+
+### Adding a product photo
+
+1. Generate a 4:5 front shot of the colourway on the paper-grey backdrop (#E4E1D8); reuse the prompt in `CREDITS.md`.
+2. `ffmpeg -i shot.jpg -vf "scale=1200:-2" -c:v libwebp -quality 82 public/products/<id>-<colour>.webp`
+3. Add `"<productId>:<Colour name>": "/products/<file>.webp"` to `src/data/productPhotos.json`.
+   Every card, quick view, bag line and product page picks it up; the detail view is a crop of it.
+4. Add a row to `CREDITS.md`.
 - No real models, brands, customers, reviews or press. Product names and copy are invented.
 
 ## Run it
