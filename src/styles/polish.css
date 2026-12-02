@@ -126,29 +126,22 @@
   list-style: none;
 }
 .site-footer__socials a {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.6rem;
-  min-height: 2.75rem;
-  padding: 0.6rem 1rem;
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
   border: 2px solid var(--paper);
   color: var(--paper);
-  text-decoration: none;
-  transition: background 0.15s, color 0.15s, border-color 0.15s;
+  transition: background 0.15s, color 0.15s, border-color 0.15s, transform 0.15s;
 }
 .site-footer__socials a:hover,
 .site-footer__socials a:focus-visible {
   background: var(--accent);
   border-color: var(--accent);
   color: var(--toner);
+  transform: rotate(-4deg);
 }
-.site-footer__social-label {
-  font-family: var(--font-display);
-  font-size: var(--step-1);
-  text-transform: uppercase;
-  line-height: 1;
-}
-.site-footer__social-handle {
-  font-size: var(--step--1);
-  overflow-wrap: anywhere;
+.site-footer__socials svg {
+  width: 1.5rem;
+  height: 1.5rem;
 }
