@@ -12,9 +12,10 @@ export const DESIGNS = {
     front: 'a small faded {ink} sigil centered on the chest just below the curved yoke seam: a thin sigil of two parallel rail lines crossed by three short sleepers, with a small diamond at the center; on the upper left sleeve, a grid of raised tonal puff-print dots, three across and five down, like station stops on a route map',
     back: 'a large faded, slightly cracked {ink} screen print centered on the back: a small illustrated lone figure in a long coat standing at the edge of an empty train platform, looking down the tracks; beside the figure, stacked lowercase serif words reading exactly "the" "last" "train" "already" "left", the word "last" much larger than the others; under it two lines of tiny fine-print text too small to read; the raised tonal dot grid continues on the left sleeve',
   },
+  // Kept as generated (user's choice): the one product besides Night Shift that uses the clock.
   'oh-a1-03': {
-    front: 'a bold raised puff-print graphic in {ink}: two wide curved crescent shapes sweep from each cuff up along the sleeves and across the chest, split by the zip, so that when zipped they form one large crescent moon across the chest; smooth thick puff texture with soft raised edges',
-    back: 'a large raised puff-print graphic centered on the upper back in {ink}: a rectangular light-switch plate with the switch flipped down, the small word "OFF" beside the switch; under it the words "LIGHTS OUT" in big condensed capitals; the crescent shapes continue from the sleeves over the shoulders',
+    front: 'a bold raised puff-print graphic in {ink}: two long tapered shapes like clock hands sweep up from each cuff along the sleeves and across the chest, their pointed tips meeting just below the collar on either side of the zip, symmetrical; smooth thick puff texture',
+    back: 'the {ink} puff-print clock-hand shapes continue from the sleeves over the shoulders, and a large {ink} puff-print circle outline sits centered on the upper back like a clock face, with the two hands meeting at its center pointing to 3:00; under the circle the words "LIGHTS OUT" in medium condensed capitals, {ink} puff print',
   },
   'oh-a1-04': {
     front: 'a small tonal puff-print monogram on the left chest reading exactly "OT" in condensed capitals, {ink}',
