@@ -52,12 +52,21 @@ for (const look of runway.looks) {
   const refDir = fileURLToPath(new URL(`incoming/runway-refs/${look.id}/`, root))
   mkdirSync(refDir, { recursive: true })
   lines.push(`**Attach, in order** (JPG copies in \`incoming/runway-refs/${look.id}/\`):`, '')
+  const cells = []
   for (const [i, it] of items.entries()) {
     const name = `${i + 1}-${ROLE[it.p.kind].split(' ')[0]}.jpg`
     if (it.photo)
       spawnSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', fileURLToPath(new URL(`public${it.photo}`, root)), '-q:v', '2', refDir + name])
-    lines.push(`${i + 1}. ${it.p.name} · ${it.colour}: ${it.photo ? `\`${name}\`` : '(no photo yet, generate it first)'}`)
+    cells.push({ i, it, name })
   }
+  // preview table so it is obvious which file goes in which slot
+  lines.push(
+    '| ' + cells.map(({ i, it }) => `${i + 1}. ${it.p.name} · ${it.colour}`).join(' | ') + ' |',
+    '|' + cells.map(() => '---').join('|') + '|',
+    '| ' + cells
+      .map(({ it, name }) => (it.photo ? `<img src="incoming/runway-refs/${look.id}/${name}" width="180" alt="${it.p.name}"><br>\`${name}\`` : 'no photo yet'))
+      .join(' | ') + ' |',
+  )
   lines.push('', '**Step 1, start frame (image, 16:9):**', '', '```')
   lines.push(
     `Photoreal fashion lookbook still, 16:9. A faceless display mannequin with a smooth matte light-grey head and hands (no face, no hair) stands at the far end of ${SETTING[look.id]}, centered, facing the camera, full body visible and small, about one third of the frame height, with lots of empty space around it. The mannequin wears exactly the garments in the reference images: ${refs}. Each garment is worn front-facing exactly as its reference shows it: the same colour, cut, print size and placement, and printed text. Do not add prints that are not visible in the references, and do not change any garment's colour. Plain dark sneakers. Camera locked at chest height, 35mm lens, cinematic night lighting, soft film grain. No other people, no added text or logos.`,
