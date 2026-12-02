@@ -49,7 +49,7 @@ const VIEW_TRANSFORM = {
   detail: 'translate(-200 -260) scale(2)',
 }
 
-export default function GarmentArt({ kind, color, view = 'front', label = true, className = '' }) {
+export default function GarmentArt({ kind, color, view = 'front', label = true, bare = false, className = '' }) {
   const light = isLight(color.hex)
   const ink = light ? '#111' : '#EDEBE4'
   return (
@@ -60,11 +60,11 @@ export default function GarmentArt({ kind, color, view = 'front', label = true, 
       aria-label={`Placeholder drawing of the ${color.name} ${kind}, ${view} view`}
       style={{ color: ink }}
     >
-      <rect width="400" height="500" fill={light ? '#2A2A28' : '#DAD7CE'} />
+      {!bare && <rect width="400" height="500" fill={light ? '#2A2A28' : '#DAD7CE'} />}
       <g transform={VIEW_TRANSFORM[view]} fill={color.hex} stroke={ink} strokeWidth="2" strokeLinejoin="round">
         {SHAPES[kind]}
       </g>
-      {label && (
+      {label && !bare && (
         <g fontFamily="Space Mono, monospace" fontSize="13" fill={light ? '#EDEBE4' : '#111'}>
           <text x="16" y="28">PLACEHOLDER · {view.toUpperCase()}</text>
           <text x="16" y="484" opacity=".7">AI product shot pending</text>

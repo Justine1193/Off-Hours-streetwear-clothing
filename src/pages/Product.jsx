@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import GarmentArt from '../components/GarmentArt'
 import SizeGuide from '../components/SizeGuide'
+import { Tape, PriceTag } from '../components/zine/Zine'
 import NotFound from './NotFound'
 import { chapters, getProductBySlug } from '../lib/catalog'
 import { formatPrice } from '../lib/money'
@@ -48,6 +49,8 @@ function ProductView({ product }) {
       <div className="pdp__layout">
         <div className="gallery">
           <div className="gallery__main" aria-live="polite">
+            <Tape className="gallery__tape--a" rotate={-7} />
+            <Tape className="gallery__tape--b" rotate={6} />
             <GarmentArt kind={product.kind} color={color} view={VIEWS[view]} />
           </div>
           <div className="gallery__thumbs" role="group" aria-label="Product images">
@@ -69,7 +72,9 @@ function ProductView({ product }) {
         <div className="pdp__info">
           <p className="pdp__chapter">{chapter.code} · {chapter.title}</p>
           <h1 className="pdp__name">{product.name}</h1>
-          <p className="pdp__price">{formatPrice(product.price)}</p>
+          <p className="pdp__price">
+            <PriceTag>{formatPrice(product.price)}</PriceTag>
+          </p>
           <p className="pdp__blurb">{product.blurb}</p>
 
           <fieldset className="picker">

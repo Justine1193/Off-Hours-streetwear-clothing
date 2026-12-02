@@ -1,0 +1,625 @@
+/* =====================================================================
+   Off Hours zine kit: photocopy grain, halftone, stickers, tape,
+   label-maker strips, price-gun tags, marker scribbles.
+   ===================================================================== */
+
+/* ---------- Photocopy grain (static, fixed) ---------- */
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.16;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.4 -0.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------- Stickers ---------- */
+.sticker {
+  display: inline-block;
+  padding: 0.35rem 0.6rem;
+  border: 2px solid var(--toner);
+  color: var(--toner);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transform: rotate(var(--rot, -4deg));
+  box-shadow: 2px 3px 0 rgb(17 17 17 / 0.28);
+}
+.sticker--yellow {
+  background: var(--sticker);
+}
+.sticker--orange {
+  background: var(--accent);
+}
+.sticker--paper {
+  background: var(--paper);
+}
+.sticker--round {
+  display: grid;
+  place-content: center;
+  width: 9.5rem;
+  height: 9.5rem;
+  padding: 1rem;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 1rem;
+}
+.sticker small {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.62rem;
+  letter-spacing: 0.04em;
+}
+
+/* ---------- Masking tape ---------- */
+.tape {
+  position: absolute;
+  z-index: 3;
+  width: 6.5rem;
+  height: 1.7rem;
+  background: rgb(222 210 168 / 0.78);
+  transform: rotate(var(--rot, -6deg));
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  /* torn-by-hand short ends (zigzag), not torn paper */
+  clip-path: polygon(0 8%, 4% 0, 8% 10%, 12% 0, 100% 0, 96% 12%, 100% 26%, 95% 40%, 100% 55%, 96% 70%, 100% 86%, 96% 100%, 0 100%, 4% 88%, 0 74%, 4% 58%, 0 42%, 4% 26%);
+}
+
+/* ---------- Label-maker strip ---------- */
+.label-strip {
+  display: inline-block;
+  padding: 0.28rem 0.65rem 0.24rem;
+  border-radius: 3px;
+  background: var(--toner);
+  color: #f6f4ee;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  text-shadow: 0 -1px 0 rgb(0 0 0 / 0.7), 0 1px 0 rgb(255 255 255 / 0.18);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.12), 0 1px 2px rgb(0 0 0 / 0.35);
+  transform: rotate(var(--rot, -1.5deg));
+}
+
+/* ---------- Price-gun tag ---------- */
+.price-tag {
+  position: relative;
+  display: inline-block;
+  padding: 0.22rem 0.55rem 0.22rem 1.25rem;
+  border: 1.5px solid var(--toner);
+  background: var(--accent);
+  color: var(--toner);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transform: rotate(-3deg);
+}
+.price-tag::before {
+  content: '';
+  position: absolute;
+  left: 0.45rem;
+  top: 50%;
+  width: 0.4rem;
+  height: 0.4rem;
+  margin-top: -0.2rem;
+  border-radius: 50%;
+  background: var(--paper);
+  box-shadow: inset 0 0 0 1.5px var(--toner);
+}
+
+/* ---------- Marker scribbles ---------- */
+.scribble {
+  position: absolute;
+  overflow: visible;
+  pointer-events: none;
+}
+
+/* =====================================================================
+   Header tracklist nav
+   ===================================================================== */
+.brand__name,
+.brand__drop {
+  text-transform: uppercase;
+}
+.tracklist-nav__item {
+  display: inline-flex;
+  gap: 0.35rem;
+  padding: 0.1rem 0.15rem;
+}
+.tracklist-nav__item[aria-current='true'] {
+  background: linear-gradient(transparent 52%, var(--accent) 52%, var(--accent) 92%, transparent 92%);
+}
+.tracklist-nav__item[aria-current='true'] .tracklist-nav__code {
+  color: var(--toner);
+}
+
+@media (max-width: 760px) {
+  :root {
+    --header-h: 5.75rem;
+  }
+  .site-header {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: var(--header-h);
+    padding-top: 0.5rem;
+    row-gap: 0.35rem;
+  }
+  .tracklist-nav {
+    display: flex;
+    order: 5;
+    width: 100%;
+    margin: 0;
+    padding-bottom: 0.45rem;
+    gap: 1rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .tracklist-nav__item {
+    white-space: nowrap;
+  }
+}
+@media (max-width: 480px) {
+  .site-header {
+    gap: 0.6rem;
+  }
+  .brand__drop {
+    display: none;
+  }
+  .demo-badge {
+    padding: 0.1rem 0.35rem;
+    font-size: 0.62rem;
+  }
+  .bag-button {
+    min-height: 2.25rem;
+    padding: 0 0.6rem;
+  }
+}
+
+/* =====================================================================
+   Intro
+   ===================================================================== */
+.intro {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    'meta meta'
+    'title drop'
+    'lede sticker';
+  align-items: end;
+  gap: 1rem var(--gutter);
+  min-height: calc(100svh - var(--header-h));
+  padding: clamp(1.5rem, 4vw, 3rem) var(--gutter) clamp(2.5rem, 6vw, 4rem);
+  overflow: hidden;
+}
+.intro__meta {
+  grid-area: meta;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  align-self: start;
+}
+.intro__kicker {
+  font-size: var(--step--1);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+.intro__title {
+  grid-area: title;
+  font-size: clamp(6rem, 25vw, 27rem);
+  line-height: 0.8;
+  letter-spacing: -0.01em;
+}
+.intro__line {
+  position: relative;
+  display: block;
+  width: fit-content;
+}
+.intro__scribble {
+  left: -2%;
+  bottom: -0.06em;
+  width: 104%;
+  height: 0.14em;
+}
+.intro__drop {
+  grid-area: drop;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding-top: 2vw;
+}
+.intro__drop-label {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+.intro__drop-num {
+  position: relative;
+  font-family: var(--font-display);
+  font-size: clamp(4.5rem, 14vw, 15rem);
+  line-height: 0.85;
+  color: var(--accent);
+}
+.intro__circle {
+  left: -22%;
+  top: -14%;
+  width: 144%;
+  height: 128%;
+}
+.intro__lede {
+  grid-area: lede;
+  max-width: 34ch;
+  margin: 0;
+  font-size: var(--step-1);
+}
+.intro__sticker {
+  grid-area: sticker;
+  justify-self: end;
+}
+.intro__tape {
+  top: 22%;
+  right: 30%;
+  width: 9rem;
+  opacity: 0.85;
+}
+
+@media (max-width: 760px) {
+  .intro {
+    grid-template-columns: 1fr;
+    grid-template-areas: 'meta' 'title' 'drop' 'lede' 'sticker';
+    min-height: auto;
+  }
+  .intro__drop {
+    align-items: flex-start;
+    padding: 0 0 0 1.75rem;
+  }
+  .intro__drop-num {
+    font-size: 7rem;
+  }
+  .intro__sticker {
+    justify-self: start;
+  }
+  .intro__tape {
+    display: none;
+  }
+}
+
+/* =====================================================================
+   Tracklist (vinyl back-cover)
+   ===================================================================== */
+.tracklist {
+  padding: clamp(3rem, 8vw, 6rem) var(--gutter);
+  border-top: 2px solid var(--toner);
+}
+.tracklist__head {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.tracklist__heading {
+  font-size: var(--step-3);
+}
+.tracklist__arrow {
+  position: relative;
+  width: 7rem;
+  height: 3.5rem;
+  transform: translateY(0.3rem) rotate(8deg);
+}
+.tracklist__sides {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 2rem var(--gutter);
+}
+.tracklist__side-title {
+  margin-bottom: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  font-weight: 700;
+  letter-spacing: 0.3em;
+}
+.tracklist__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 2px solid var(--toner);
+}
+.tracklist__row {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--toner);
+  text-decoration: none;
+}
+.tracklist__code {
+  width: 2.25rem;
+  font-weight: 700;
+}
+.tracklist__title {
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  text-transform: uppercase;
+  transition: color 0.15s;
+}
+.tracklist__row:hover .tracklist__title,
+.tracklist__row:focus-visible .tracklist__title {
+  color: var(--accent);
+}
+.tracklist__dots {
+  flex: 1;
+  border-bottom: 2px dotted var(--toner);
+  transform: translateY(-0.4em);
+}
+.tracklist__count {
+  font-size: var(--step--1);
+  font-weight: 700;
+}
+
+/* =====================================================================
+   Chapter opener: full-screen shot, giant title, halftone wipe
+   ===================================================================== */
+.chapter-open {
+  --dot: 1.5px;
+  position: relative;
+  min-height: 100svh;
+  overflow: hidden;
+  background: #0d0d0d;
+  color: var(--paper);
+}
+.chapter-open__shot {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 70% at 50% 40%, #4b4a46 0%, #1c1c1b 58%, #0d0d0d 100%);
+}
+.chapter-open__shot::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgb(237 235 228 / 0.16) 1px, transparent 1.7px) 0 0 / 6px 6px;
+}
+.chapter-open__art {
+  position: absolute;
+  left: 50%;
+  top: 8%;
+  height: 74%;
+  width: auto;
+  transform: translateX(-50%);
+  filter: grayscale(1) contrast(1.3) brightness(1.5);
+  opacity: 0.75;
+}
+.chapter-open__top {
+  position: absolute;
+  top: 1.5rem;
+  left: var(--gutter);
+  right: var(--gutter);
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+.chapter-open .label-strip {
+  background: var(--accent);
+  color: var(--toner);
+  text-shadow: none;
+}
+.chapter-open__title {
+  position: absolute;
+  left: var(--gutter);
+  right: var(--gutter);
+  bottom: 16vh;
+  z-index: 2;
+  font-size: clamp(5rem, 21vw, 24rem);
+  line-height: 0.8;
+  overflow-wrap: anywhere;
+}
+.chapter-open__code {
+  display: block;
+  margin-bottom: 0.1em;
+  font-size: 0.24em;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+}
+.halftone-wipe {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  height: 55%;
+  background: radial-gradient(circle, var(--paper) var(--dot), transparent calc(var(--dot) + 0.6px)) 50% 100% / 18px 18px;
+  -webkit-mask-image: linear-gradient(to top, #000 0%, #000 18%, transparent 100%);
+  mask-image: linear-gradient(to top, #000 0%, #000 18%, transparent 100%);
+}
+.halftone-wipe::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 6px;
+  background: var(--paper);
+}
+
+/* =====================================================================
+   Zine product grid
+   ===================================================================== */
+.zine-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 3.5rem clamp(1rem, 3vw, 2.5rem);
+  padding: clamp(2rem, 6vw, 5rem) var(--gutter) clamp(4rem, 10vw, 8rem);
+}
+.zine-grid .product-card:nth-child(4n + 1) {
+  grid-column: 1 / span 5;
+}
+.zine-grid .product-card:nth-child(4n + 2) {
+  grid-column: 7 / span 5;
+  margin-top: 7rem;
+}
+.zine-grid .product-card:nth-child(4n + 3) {
+  grid-column: 2 / span 4;
+}
+.zine-grid .product-card:nth-child(4n + 4) {
+  grid-column: 7 / span 6;
+  margin-top: -2rem;
+}
+@media (max-width: 700px) {
+  .zine-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem 1rem;
+  }
+  .zine-grid .product-card:nth-child(n) {
+    grid-column: auto;
+    margin-top: 0;
+  }
+  .zine-grid .product-card:nth-child(2n) {
+    margin-top: 2.5rem;
+  }
+}
+
+.product-card {
+  transform: rotate(var(--tilt, 0deg));
+  transition: transform 0.35s var(--ease-out);
+}
+.product-card:hover,
+.product-card:focus-within {
+  transform: rotate(0deg) translateY(-4px);
+}
+.product-card__link {
+  display: block;
+  text-decoration: none;
+}
+.product-card__media {
+  position: relative;
+  border: 2px solid var(--toner);
+  box-shadow: 5px 7px 0 rgb(17 17 17 / 0.14);
+}
+.product-card__media .garment-art {
+  filter: contrast(1.06);
+}
+.product-card__tape {
+  top: -0.85rem;
+}
+.product-card__price {
+  position: absolute;
+  right: 0.7rem;
+  bottom: 0.8rem;
+  z-index: 2;
+}
+.product-card__meta {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin-top: 0.9rem;
+}
+.product-card__num {
+  font-size: var(--step--1);
+  font-weight: 700;
+  color: var(--muted);
+}
+.product-card__name {
+  font-size: var(--step-2);
+}
+.product-card__link:hover .product-card__name {
+  color: var(--accent);
+}
+.product-card__colors {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+.product-card__dot {
+  width: 0.8rem;
+  height: 0.8rem;
+  border: 1.5px solid var(--toner);
+  border-radius: 50%;
+}
+.product-card__dot:last-of-type {
+  margin-right: 0.3rem;
+}
+@media (max-width: 700px) {
+  .product-card__name {
+    font-size: var(--step-1);
+  }
+  .product-card__num {
+    display: none;
+  }
+}
+
+/* =====================================================================
+   Product page touches
+   ===================================================================== */
+.gallery__main {
+  position: relative;
+  box-shadow: 6px 8px 0 rgb(17 17 17 / 0.14);
+}
+.gallery__tape--a {
+  top: -0.9rem;
+  left: 10%;
+}
+.gallery__tape--b {
+  top: -0.8rem;
+  right: 12%;
+}
+.pdp__price .price-tag {
+  font-size: var(--step-1);
+}
+.pdp__name {
+  font-size: clamp(3rem, 2rem + 5vw, 6.5rem);
+}
+
+/* =====================================================================
+   Footer: back page of the zine
+   ===================================================================== */
+.site-footer {
+  position: relative;
+  overflow: hidden;
+}
+.site-footer__mark {
+  display: block;
+  margin: 2.5rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 18vw, 18rem);
+  line-height: 0.8;
+  text-transform: uppercase;
+  color: transparent;
+  -webkit-text-stroke: 1.5px #5a5853;
+}
+
+/* =====================================================================
+   Reduced motion
+   ===================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  .product-card,
+  .button {
+    transition: none;
+  }
+  .product-card:hover,
+  .product-card:focus-within {
+    transform: rotate(var(--tilt, 0deg));
+  }
+  .modal[open],
+  .modal--drawer[open] {
+    animation: none;
+  }
+  .chapter-open {
+    --dot: 5px;
+  }
+}

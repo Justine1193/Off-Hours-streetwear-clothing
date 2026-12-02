@@ -1,57 +1,135 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import { useLocation } from 'react-router-dom'
 import ProductCard from '../components/ProductCard'
+import ChapterOpener from '../components/ChapterOpener'
+import { Sticker, Tape, LabelStrip, Scribble } from '../components/zine/Zine'
 import { chapters, productsByChapter } from '../lib/catalog'
+import { ScrollTrigger, gsap } from '../lib/gsap'
+import { scrollToId } from '../lib/smoothScroll'
+import { useUi } from '../store/ui'
 
 export default function Home() {
   const { hash } = useLocation()
+  const rootRef = useRef(null)
+  const setActiveChapter = useUi((s) => s.setActiveChapter)
 
-  // Support /#A1 links from the tracklist nav (also when arriving from another page).
+  // /#A1 links (also when arriving from another page).
   useEffect(() => {
     if (!hash) return
-    const el = document.getElementById(hash.slice(1))
-    if (el) el.scrollIntoView({ block: 'start' })
+    const id = hash.slice(1)
+    // Wait a frame so layout + ScrollTriggers exist.
+    const raf = requestAnimationFrame(() => scrollToId(id, { immediate: true }))
+    return () => cancelAnimationFrame(raf)
   }, [hash])
 
+  // Which track is on screen, for the tracklist nav.
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      chapters.forEach((c, i) => {
+        ScrollTrigger.create({
+          trigger: `#${c.code}`,
+          start: 'top 55%',
+          end: 'bottom 55%',
+          onToggle: (self) => {
+            if (self.isActive) setActiveChapter(c.code)
+            else if (i === 0 && self.direction < 0) setActiveChapter(null)
+          },
+        })
+      })
+    }, rootRef)
+    return () => {
+      ctx.revert()
+      setActiveChapter(null)
+    }
+  }, [setActiveChapter])
+
+  const sides = ['A', 'B']
+
   return (
-    <>
+    <div ref={rootRef}>
       <section className="intro" aria-labelledby="intro-title">
-        <p className="intro__kicker">Demo store · AI-generated runway</p>
+        <div className="intro__meta">
+          <LabelStrip>Drop 01 · Winter</LabelStrip>
+          <span className="intro__kicker">Cat. no. OH-001 · 16 pieces · 4 tracks</span>
+        </div>
+
         <h1 id="intro-title" className="intro__title">
-          Off Hours <span className="intro__drop">Drop 01</span>
+          <span className="intro__line">Off</span>
+          <span className="intro__line intro__line--indent">
+            Hours
+            <Scribble type="underline" className="intro__scribble" />
+          </span>
         </h1>
-        <p className="intro__lede">Clothes for after close. Four tracks: hoodies, crewnecks, cargos, caps.</p>
+
+        <div className="intro__drop">
+          <span className="intro__drop-label">Drop</span>
+          <span className="intro__drop-num">
+            01
+            <Scribble type="circle" className="intro__circle" strokeWidth={5} />
+          </span>
+        </div>
+
+        <p className="intro__lede">
+          Clothes for after close. Heavy fleece, wide cargos, caps for the walk home.
+        </p>
+
+        <Sticker tone="yellow" shape="round" rotate={8} className="intro__sticker">
+          Demo store
+          <small>No payments · nothing ships</small>
+        </Sticker>
+        <Tape className="intro__tape" rotate={-12} />
       </section>
 
       <section className="tracklist" aria-labelledby="tracklist-title">
-        <h2 id="tracklist-title" className="visually-hidden">Tracklist</h2>
-        <ol className="tracklist__list">
-          {chapters.map((c) => (
-            <li key={c.code}>
-              <a href={`#${c.code}`} className="tracklist__row">
-                <span className="tracklist__code">{c.code}</span>
-                <span className="tracklist__title">{c.title}</span>
-                <span className="tracklist__dots" aria-hidden="true" />
-                <span className="tracklist__count">{String(productsByChapter(c.code).length).padStart(2, '0')}</span>
-              </a>
-            </li>
+        <div className="tracklist__head">
+          <h2 id="tracklist-title" className="tracklist__heading">Tracklist</h2>
+          <Scribble type="arrow" className="tracklist__arrow" strokeWidth={4} />
+        </div>
+        <div className="tracklist__sides">
+          {sides.map((side) => (
+            <div key={side} className="tracklist__side">
+              <h3 className="tracklist__side-title">Side {side}</h3>
+              <ol className="tracklist__list">
+                {chapters
+                  .filter((c) => c.side === side)
+                  .map((c) => (
+                    <li key={c.code}>
+                      <a
+                        href={`#${c.code}`}
+                        className="tracklist__row"
+                        onClick={(e) => {
+                          e.preventDefault()
+                          scrollToId(c.code)
+                        }}
+                      >
+                        <span className="tracklist__code">{c.code}</span>
+                        <span className="tracklist__title">{c.title}</span>
+                        <span className="tracklist__dots" aria-hidden="true" />
+                        <span className="tracklist__count">
+                          {String(productsByChapter(c.code).length).padStart(2, '0')} pcs
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+              </ol>
+            </div>
           ))}
-        </ol>
+        </div>
       </section>
 
-      {chapters.map((c) => (
-        <section key={c.code} id={c.code} className="chapter" aria-labelledby={`${c.code}-title`}>
-          <header className="chapter__head">
-            <span className="chapter__code">{c.code}</span>
-            <h2 id={`${c.code}-title`} className="chapter__title">{c.title}</h2>
-          </header>
-          <div className="product-grid">
-            {productsByChapter(c.code).map((p) => (
-              <ProductCard key={p.id} product={p} />
-            ))}
-          </div>
-        </section>
-      ))}
-    </>
+      {chapters.map((c, i) => {
+        const items = productsByChapter(c.code)
+        return (
+          <section key={c.code} id={c.code} className="chapter" aria-labelledby={`${c.code}-title`}>
+            <ChapterOpener chapter={c} index={i} total={chapters.length} product={items[0]} />
+            <div className="zine-grid">
+              {items.map((p, j) => (
+                <ProductCard key={p.id} product={p} index={j} />
+              ))}
+            </div>
+          </section>
+        )
+      })}
+    </div>
   )
 }

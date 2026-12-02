@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { setScrollLocked } from '../lib/smoothScroll'
 
 /**
  * Native <dialog> wrapper: showModal() gives us a focus trap, inert background
@@ -18,8 +19,10 @@ export default function Modal({ open, onClose, label, variant = 'center', childr
     if (!open) return
     const prev = document.documentElement.style.overflow
     document.documentElement.style.overflow = 'hidden'
+    setScrollLocked(true)
     return () => {
       document.documentElement.style.overflow = prev
+      setScrollLocked(false)
     }
   }, [open])
 
