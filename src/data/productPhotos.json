@@ -1,3 +1,5 @@
 {
-  "oh-a1-01:Toner": "/products/oh-a1-01-toner.webp"
+  "oh-a1-01:Toner": {
+    "front": "/products/oh-a1-01-toner.webp"
+  }
 }

@@ -16,13 +16,16 @@ presented as a zine-style "drop", with a scroll-driven runway where each look wa
   (Creative Claw), each tagged "AI-generated" on the site and listed in `CREDITS.md`. The rest are
   still code-drawn placeholders, stamped "PLACEHOLDER".
 
-### Adding a product photo
+### Adding product photos
 
-1. Generate a 4:5 front shot of the colourway on the paper-grey backdrop (#E4E1D8); reuse the prompt in `CREDITS.md`.
-2. `ffmpeg -i shot.jpg -vf "scale=1200:-2" -c:v libwebp -quality 82 public/products/<id>-<colour>.webp`
-3. Add `"<productId>:<Colour name>": "/products/<file>.webp"` to `src/data/productPhotos.json`.
-   Every card, quick view, bag line and product page picks it up; the detail view is a crop of it.
-4. Add a row to `CREDITS.md`.
+1. `PROMPTS.md` has a ready-to-paste prompt for every colourway, front and back (66 in all), each
+   with the file name to save it under. Designs live in `scripts/designs.mjs`; after editing them,
+   run `npm run photos:prompts` to rewrite `PROMPTS.md`.
+2. Save the images into `incoming/` (git-ignored) under those names, e.g. `night-shift-hoodie--toner--front.png`.
+3. `npm run photos:import` crops each to 4:5, writes `public/products/<id>-<colour>-<view>.webp`,
+   maps it in `src/data/productPhotos.json`, adds a row to `CREDITS.md` and moves the original to
+   `incoming/done/`. Set `PHOTO_SOURCE` to credit a different tool. Every card, quick view, bag line
+   and product page picks the photos up; the detail view is a crop of the front.
 - No real models, brands, customers, reviews or press. Product names and copy are invented.
 
 ## Run it

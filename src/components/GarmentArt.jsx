@@ -51,8 +51,9 @@ const VIEW_TRANSFORM = {
 }
 
 export default function GarmentArt({ productId, kind, color, view = 'front', label = true, bare = false, className = '' }) {
-  // AI product shot (front only). The detail view is a close crop of it; back stays a placeholder.
-  const photo = productId && !bare && view !== 'back' ? PHOTOS[`${productId}:${color.name}`] : null
+  // AI product shots: front and back. The detail view is a close crop of the front.
+  const shots = productId && !bare ? PHOTOS[`${productId}:${color.name}`] : null
+  const photo = shots?.[view === 'detail' ? 'front' : view]
   if (photo) {
     return (
       <span className={`garment-photo garment-photo--${view} ${className}`}>
@@ -60,7 +61,7 @@ export default function GarmentArt({ productId, kind, color, view = 'front', lab
           src={photo}
           alt={`AI-generated product photo of the ${color.name} ${kind}, ${view} view`}
           width="1200"
-          height="1490"
+          height="1500"
           loading="lazy"
           decoding="async"
         />
