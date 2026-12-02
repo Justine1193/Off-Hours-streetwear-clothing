@@ -18,6 +18,10 @@ const SETTING = {
   'look-03': 'a long empty concrete corridor lit by a row of fluorescent tubes',
   'look-04': 'an empty night bus stop on a quiet road, glowing shelter light, a bus pulling away far behind',
 }
+const COLOUR_WORDS = {
+  Toner: 'near-black', Photocopy: 'warm off-white', 'Hi-Vis': 'bright hi-vis orange', 'Platform Grey': 'mid grey',
+  'Sticker Yellow': 'bright sticker yellow', 'Night Bus Blue': 'deep navy blue', Ash: 'pale ash grey', Concrete: 'dark concrete grey',
+}
 const ROLE = { hoodie: 'hoodie', crew: 'crewneck sweatshirt', cargo: 'cargo trousers', cap: 'cap' }
 
 const lines = [
@@ -39,7 +43,10 @@ for (const look of runway.looks) {
     const p = products.find((x) => x.id === h.productId)
     return { p, colour: h.color, photo: photos[`${p.id}:${h.color}`]?.front }
   })
-  const refs = items.map((it, i) => `Image ${i + 1} is the exact ${ROLE[it.p.kind]}`).join('; ')
+  const colourOf = (it) => it.p.colors.find((c) => c.name === it.colour)
+  const refs = items
+    .map((it, i) => `Image ${i + 1} is the exact ${ROLE[it.p.kind]}, ${COLOUR_WORDS[it.colour]} (${colourOf(it).hex})`)
+    .join('; ')
   lines.push(`## ${look.id} · ${look.name}`, '')
   // copy the reference photos out as JPGs (Flow uploads may not take webp)
   const refDir = fileURLToPath(new URL(`incoming/runway-refs/${look.id}/`, root))
@@ -53,7 +60,7 @@ for (const look of runway.looks) {
   }
   lines.push('', '**Step 1, start frame (image, 16:9):**', '', '```')
   lines.push(
-    `Photoreal fashion lookbook still, 16:9. A faceless display mannequin with a smooth matte light-grey head and hands (no face, no hair) stands at the far end of ${SETTING[look.id]}, centered, facing the camera, full body visible and small in the frame. The mannequin wears exactly the garments in the reference images: ${refs}. Keep every garment's colour, cut, print and printed text exactly as in its reference. Plain dark sneakers. Camera locked at chest height, 35mm lens, cinematic night lighting, soft film grain. No other people, no added text or logos.`,
+    `Photoreal fashion lookbook still, 16:9. A faceless display mannequin with a smooth matte light-grey head and hands (no face, no hair) stands at the far end of ${SETTING[look.id]}, centered, facing the camera, full body visible and small, about one third of the frame height, with lots of empty space around it. The mannequin wears exactly the garments in the reference images: ${refs}. Each garment is worn front-facing exactly as its reference shows it: the same colour, cut, print size and placement, and printed text. Do not add prints that are not visible in the references, and do not change any garment's colour. Plain dark sneakers. Camera locked at chest height, 35mm lens, cinematic night lighting, soft film grain. No other people, no added text or logos.`,
   )
   lines.push('```', '', '**Step 2, walk video (Veo, frames to video, 16:9, 8 s):**', '', '```')
   lines.push(
